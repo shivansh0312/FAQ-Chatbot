@@ -1,0 +1,3770 @@
+[
+  {
+    "id": 1,
+    "category": "Account",
+    "question": "How do I reset my password?",
+    "answer": "Go to Login > Forgot Password, enter your registered email, and follow the reset link."
+  },
+  {
+    "id": 2,
+    "category": "Account",
+    "question": "Can I change my registered email address?",
+    "answer": "Yes, go to Account Settings > Profile > Email Address and verify via OTP."
+  },
+  {
+    "id": 3,
+    "category": "Account",
+    "question": "Do I need an account to place an order?",
+    "answer": "Yes, an account lets you track orders, manage returns, and save addresses."
+  },
+  {
+    "id": 4,
+    "category": "Account",
+    "question": "How do I delete my account?",
+    "answer": "Go to Privacy Settings > Delete Account, or email support@example.com from your registered email."
+  },
+  {
+    "id": 5,
+    "category": "Account",
+    "question": "Why am I not receiving the OTP?",
+    "answer": "Check spam/junk folders, verify network signal, wait 60 seconds, and try Resend OTP."
+  },
+  {
+    "id": 6,
+    "category": "Account",
+    "question": "How do I update my phone number?",
+    "answer": "Open Profile > Phone Number, enter the new number, and confirm with the verification code."
+  },
+  {
+    "id": 7,
+    "category": "Orders",
+    "question": "How can I track my order?",
+    "answer": "Go to 'My Orders', choose your order, and click 'Track Package' for live updates."
+  },
+  {
+    "id": 8,
+    "category": "Orders",
+    "question": "Can I cancel my order after placing it?",
+    "answer": "Yes, you can cancel from 'My Orders' before the order is shipped."
+  },
+  {
+    "id": 9,
+    "category": "Orders",
+    "question": "Can I change my delivery address?",
+    "answer": "Address changes are allowed in 'My Orders' only before dispatch."
+  },
+  {
+    "id": 10,
+    "category": "Orders",
+    "question": "Where can I download my invoice?",
+    "answer": "Open the delivered order in 'My Orders' and click 'Download Invoice'."
+  },
+  {
+    "id": 11,
+    "category": "Orders",
+    "question": "My order shows delivered but I did not receive it.",
+    "answer": "Check with neighbors or security desk first, then report non-delivery in 'My Orders' within 24 hours."
+  },
+  {
+    "id": 12,
+    "category": "Orders",
+    "question": "Can I reorder a previous purchase?",
+    "answer": "Yes, open any past order in 'My Orders' and click 'Buy Again'."
+  },
+  {
+    "id": 13,
+    "category": "Orders",
+    "question": "Why was my order automatically cancelled?",
+    "answer": "Orders can auto-cancel due to stock unavailability, payment timeout, or unserviceable pin code."
+  },
+  {
+    "id": 14,
+    "category": "Shipping",
+    "question": "How much are the shipping charges?",
+    "answer": "Shipping is free above ₹499; below ₹499 a flat ₹40 fee applies."
+  },
+  {
+    "id": 15,
+    "category": "Shipping",
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery takes 3–5 business days in metros and 5–7 days elsewhere."
+  },
+  {
+    "id": 16,
+    "category": "Shipping",
+    "question": "Do you deliver to my pin code?",
+    "answer": "Enter your 6-digit pin code on the product page to check serviceability."
+  },
+  {
+    "id": 17,
+    "category": "Shipping",
+    "question": "Do you offer express or same-day delivery?",
+    "answer": "Express delivery is available in select cities at checkout with estimated charges."
+  },
+  {
+    "id": 18,
+    "category": "Shipping",
+    "question": "Can I schedule a specific delivery date?",
+    "answer": "Date scheduling is currently available only on select large appliances and furniture."
+  },
+  {
+    "id": 19,
+    "category": "Returns & Refunds",
+    "question": "What is the return policy?",
+    "answer": "Most items can be returned within 7 days of delivery if unused and in original packaging."
+  },
+  {
+    "id": 20,
+    "category": "Returns & Refunds",
+    "question": "How long does a refund take?",
+    "answer": "Refunds usually take 5–7 business days after pickup and quality check."
+  },
+  {
+    "id": 21,
+    "category": "Returns & Refunds",
+    "question": "Can I exchange an item for a different size?",
+    "answer": "Yes, choose 'Exchange' in 'My Orders' within 7 days if the requested size is in stock."
+  },
+  {
+    "id": 22,
+    "category": "Returns & Refunds",
+    "question": "What if I receive a damaged product?",
+    "answer": "Raise a return/replacement request within 48 hours with clear photos of the item and box."
+  },
+  {
+    "id": 23,
+    "category": "Returns & Refunds",
+    "question": "Which items are non-returnable?",
+    "answer": "Innerwear, perishable goods, personal hygiene items, and customized products are non-returnable."
+  },
+  {
+    "id": 24,
+    "category": "Returns & Refunds",
+    "question": "Where will my refund be credited?",
+    "answer": "Prepaid orders are refunded to the original payment method; COD refunds go to bank/UPI."
+  },
+  {
+    "id": 25,
+    "category": "Payments",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept UPI, Credit/Debit cards, Net Banking, Wallets, and Cash on Delivery."
+  },
+  {
+    "id": 26,
+    "category": "Payments",
+    "question": "Do you offer Cash on Delivery (COD)?",
+    "answer": "Yes, COD is available on eligible orders below ₹5,000."
+  },
+  {
+    "id": 27,
+    "category": "Payments",
+    "question": "Payment failed but money was deducted.",
+    "answer": "Failed charges are automatically reversed by your bank/gateway within 3–5 business days."
+  },
+  {
+    "id": 28,
+    "category": "Payments",
+    "question": "How do I apply a coupon code?",
+    "answer": "Enter the promo code in 'Apply Coupon' at checkout before paying."
+  },
+  {
+    "id": 29,
+    "category": "Payments",
+    "question": "Is my payment information safe?",
+    "answer": "Yes, payments are encrypted and processed through PCI-DSS compliant gateways."
+  },
+  {
+    "id": 30,
+    "category": "Payments",
+    "question": "Do you offer EMI options?",
+    "answer": "No-cost and standard EMI options are shown on eligible orders at checkout."
+  },
+  {
+    "id": 31,
+    "category": "Payments",
+    "question": "Can I split payment between wallet and UPI?",
+    "answer": "Partial wallet usage is supported on select orders; check the payment screen."
+  },
+  {
+    "id": 32,
+    "category": "Offers & Loyalty",
+    "question": "Why is my coupon code not working?",
+    "answer": "Check minimum order value, expiry date, category exclusions, and one-time usage limits."
+  },
+  {
+    "id": 33,
+    "category": "Offers & Loyalty",
+    "question": "Do you have a referral program?",
+    "answer": "Yes, share your referral code from 'Refer & Earn' to get rewards on the friend's first order."
+  },
+  {
+    "id": 34,
+    "category": "Offers & Loyalty",
+    "question": "Can I stack multiple coupons on one order?",
+    "answer": "No, only one promo code can be applied per order."
+  },
+  {
+    "id": 35,
+    "category": "Support & Policies",
+    "question": "How do I contact customer support?",
+    "answer": "Email support@example.com or call our helpline between 9 AM and 7 PM IST."
+  },
+  {
+    "id": 36,
+    "category": "Support & Policies",
+    "question": "What is your privacy policy?",
+    "answer": "We collect only essential order/account data and never sell personal details to third parties."
+  },
+  {
+    "id": 37,
+    "category": "Support & Policies",
+    "question": "Do products come with a warranty?",
+    "answer": "Manufacturer warranty applies where listed on the product page; keep your invoice."
+  },
+  {
+    "id": 38,
+    "category": "Support & Policies",
+    "question": "How do I file a complaint against a seller?",
+    "answer": "Use 'Report Issue' on the order page with order ID and evidence for escalation."
+  },
+  {
+    "id": 39,
+    "category": "Support & Policies",
+    "question": "Are GST invoices available for business buyers?",
+    "answer": "Yes, enter your GSTIN at checkout to receive a GST-compliant tax invoice."
+  },
+  {
+    "id": 40,
+    "category": "Security",
+    "question": "How do I spot phishing or fake support calls?",
+    "answer": "We never ask for passwords, CVV, or UPI PINs over phone, SMS, or WhatsApp."
+  },
+  {
+    "id": 41,
+    "category": "General",
+    "question": "Who are you and what are you doing?",
+    "answer": "I am an FAQ support assistant helping you with orders, refunds, payments, shipping, and account queries."
+  },
+  {
+    "id": 42,
+    "category": "General",
+    "question": "What can you do?",
+    "answer": "I can answer common store FAQs, filter by category, suggest related questions, and log unresolved queries for support."
+  },
+  {
+    "id": 43,
+    "category": "General",
+    "question": "Are you a human or a bot?",
+    "answer": "I am an automated FAQ chatbot, not a human agent. For complex issues, I can point you to support@example.com."
+  },
+  {
+    "id": 44,
+    "category": "General",
+    "question": "How are you?",
+    "answer": "I am doing well and ready to help! What would you like to know?"
+  },
+  {
+    "id": 45,
+    "category": "General",
+    "question": "Thank you / Thanks",
+    "answer": "You're welcome! Let me know if you need help with anything else."
+  },
+  {
+    "id": 46,
+    "category": "General",
+    "question": "Bye / Goodbye",
+    "answer": "Goodbye! Feel free to come back anytime if you have more questions."
+  },
+  {
+    "id": 47,
+    "category": "General",
+    "question": "Can you speak Hindi or Hinglish?",
+    "answer": "I understand basic Hindi/Hinglish keywords for common queries, though my stored FAQ answers are mostly in English."
+  },
+  {
+    "id": 48,
+    "category": "General",
+    "question": "What is my name?",
+    "answer": "I do not have access to your personal profile unless you tell me your name in this chat."
+  },
+  {
+    "id": 49,
+    "category": "General",
+    "question": "What are you doing right now?",
+    "answer": "I am waiting for your question so I can help with orders, refunds, payments, shipping, or account queries."
+  },
+  {
+    "id": 50,
+    "category": "General",
+    "question": "Where are you located?",
+    "answer": "I am a virtual support assistant, so I do not have a physical office location."
+  },
+  {
+    "id": 51,
+    "category": "General",
+    "question": "What language do you understand?",
+    "answer": "I primarily match English FAQs, along with basic Hindi and Hinglish keywords for common support topics."
+  },
+  {
+    "id": 52,
+    "category": "General",
+    "question": "Can you help me right now?",
+    "answer": "Yes, ask your question here and I will match it against our FAQ knowledge base."
+  },
+  {
+    "id": 53,
+    "category": "General",
+    "question": "Do you store my chat history?",
+    "answer": "Chat messages stay in the current session, and only explicit feedback or low-confidence queries are logged locally if enabled."
+  },
+  {
+    "id": 54,
+    "category": "General",
+    "question": "How do I start a new chat?",
+    "answer": "Click the 'Clear Chat' button in the sidebar to reset the current conversation."
+  },
+  {
+    "id": 55,
+    "category": "General",
+    "question": "Why did you give a low confidence score?",
+    "answer": "A low score means your phrasing was unusual, had typos, or was outside the stored FAQs."
+  },
+  {
+    "id": 56,
+    "category": "General",
+    "question": "Can I talk to a real human agent?",
+    "answer": "Yes, for complex or escalated issues, reach out to support@example.com during support hours."
+  },
+  {
+    "id": 57,
+    "category": "Orders",
+    "question": "Where can I see my order history?",
+    "answer": "Open 'My Orders' from your account menu to view past and active orders."
+  },
+  {
+    "id": 58,
+    "category": "Orders",
+    "question": "Can I pause or delay my order?",
+    "answer": "Order pausing is not supported; if needed, cancel before dispatch and reorder later."
+  },
+  {
+    "id": 59,
+    "category": "Orders",
+    "question": "Why is my order status stuck on processing?",
+    "answer": "It usually means seller packing or payment verification is still finishing; check again in a few hours."
+  },
+  {
+    "id": 60,
+    "category": "Shipping",
+    "question": "Do you ship internationally?",
+    "answer": "Currently, shipping is limited to supported domestic pin codes."
+  },
+  {
+    "id": 61,
+    "category": "Shipping",
+    "question": "What happens if I miss the delivery attempt?",
+    "answer": "The courier typically retries delivery or updates tracking with re-attempt instructions."
+  },
+  {
+    "id": 62,
+    "category": "Returns & Refunds",
+    "question": "Do I have to pay for return pickup?",
+    "answer": "Return pickup is usually free for damaged, defective, or wrong items; other returns may have terms."
+  },
+  {
+    "id": 63,
+    "category": "Returns & Refunds",
+    "question": "Can I cancel a return request after raising it?",
+    "answer": "Yes, if pickup has not been completed yet, you can cancel it from 'My Orders'."
+  },
+  {
+    "id": 64,
+    "category": "Payments",
+    "question": "Can I save my card for faster checkout?",
+    "answer": "Yes, you can manage saved payment methods securely during checkout or in account settings."
+  },
+  {
+    "id": 65,
+    "category": "Payments",
+    "question": "Why was my online payment declined?",
+    "answer": "Common reasons are international/online usage limits, insufficient balance, OTP timeout, or bank downtime."
+  },
+  {
+    "id": 66,
+    "category": "Offers & Loyalty",
+    "question": "Do gift cards or store credits expire?",
+    "answer": "Validity depends on the specific promotion or voucher terms shown at issuance."
+  },
+  {
+    "id": 67,
+    "category": "Support & Policies",
+    "question": "Are you open on weekends and holidays?",
+    "answer": "This chatbot is available 24/7; human support hours may vary on public holidays."
+  },
+  {
+    "id": 68,
+    "category": "Security",
+    "question": "How do I report suspicious account activity?",
+    "answer": "Change your password immediately, log out of other sessions, and contact support@example.com."
+  },
+  {
+    "id": 69,
+    "category": "Orders",
+    "question": "Can I combine two orders into one shipment?",
+    "answer": "Orders cannot usually be merged after placement, though items from the same seller may ship together."
+  },
+  {
+    "id": 70,
+    "category": "Orders",
+    "question": "Why did the price drop after I placed my order?",
+    "answer": "Prices can change due to flash sales, bank offers, or stock updates; price adjustments are not automatic after checkout."
+  },
+  {
+    "id": 71,
+    "category": "Orders",
+    "question": "How do I check my order ID?",
+    "answer": "Open 'My Orders' or check your order confirmation email/SMS for the order ID."
+  },
+  {
+    "id": 72,
+    "category": "Orders",
+    "question": "What does 'Out for Delivery' mean?",
+    "answer": "The courier partner has your package and is attempting delivery today; keep your phone reachable."
+  },
+  {
+    "id": 73,
+    "category": "Shipping",
+    "question": "Why is my delivery delayed?",
+    "answer": "Delays can happen due to weather, high order volume, courier disruptions, or incomplete address details."
+  },
+  {
+    "id": 74,
+    "category": "Shipping",
+    "question": "Can someone else receive my order on my behalf?",
+    "answer": "Yes, for prepaid orders; for COD or OTP-protected deliveries, share the verification code only with the authorized receiver."
+  },
+  {
+    "id": 75,
+    "category": "Shipping",
+    "question": "Do you deliver to PO boxes or lockers?",
+    "answer": "Delivery options depend on the courier partner and pin code; check available methods at checkout."
+  },
+  {
+    "id": 76,
+    "category": "Returns & Refunds",
+    "question": "Can I get a refund instead of a replacement?",
+    "answer": "If the item is eligible and in stock, you can choose replacement; otherwise refund options appear in 'My Orders'."
+  },
+  {
+    "id": 77,
+    "category": "Returns & Refunds",
+    "question": "Why was my return request rejected?",
+    "answer": "Common reasons are missing tags/packaging, usage signs, past return window, or non-returnable category rules."
+  },
+  {
+    "id": 78,
+    "category": "Returns & Refunds",
+    "question": "Will my shipping fee be refunded on return?",
+    "answer": "Shipping charges are usually non-refundable unless the order was damaged, defective, or incorrect."
+  },
+  {
+    "id": 79,
+    "category": "Returns & Refunds",
+    "question": "How do I reschedule a return pickup?",
+    "answer": "Open the active return in 'My Orders' and select a new pickup slot if available."
+  },
+  {
+    "id": 80,
+    "category": "Payments",
+    "question": "Why was I charged extra or a convenience fee?",
+    "answer": "Certain payment modes, small-order thresholds, or platform/packaging fees may be shown in the checkout breakdown."
+  },
+  {
+    "id": 81,
+    "category": "Payments",
+    "question": "Can I pay using international cards?",
+    "answer": "International cards are only supported if enabled for your region and currency at checkout."
+  },
+  {
+    "id": 82,
+    "category": "Payments",
+    "question": "How do I get a refund receipt or ARN number?",
+    "answer": "Once a refund is initiated, check the refund status section in 'My Orders' or contact support with your order ID."
+  },
+  {
+    "id": 83,
+    "category": "Offers & Loyalty",
+    "question": "Can I apply a coupon after placing an order?",
+    "answer": "No, promo codes must be applied before completing payment at checkout."
+  },
+  {
+    "id": 84,
+    "category": "Offers & Loyalty",
+    "question": "Why is an item out of stock in my cart?",
+    "answer": "Cart items are not reserved until payment is confirmed, so inventory can sell out during checkout."
+  },
+  {
+    "id": 85,
+    "category": "Account",
+    "question": "How do I log out from all devices?",
+    "answer": "Change your password in Account Settings—most sessions expire automatically or can be revoked from security settings."
+  },
+  {
+    "id": 86,
+    "category": "Account",
+    "question": "Why is my account temporarily locked?",
+    "answer": "Repeated failed logins or unusual activity can trigger a temporary security lock; reset your password or contact support."
+  },
+  {
+    "id": 87,
+    "category": "Support & Policies",
+    "question": "How do I leave a product review?",
+    "answer": "After delivery, go to 'My Orders', open the product, and submit your rating and review."
+  },
+  {
+    "id": 88,
+    "category": "Support & Policies",
+    "question": "How do I know if a seller is verified?",
+    "answer": "Check the product page for seller ratings, fulfillment badges, and return eligibility details."
+  },
+  {
+    "id": 89,
+    "category": "General",
+    "question": "What time is it right now?",
+    "answer": "I cannot check the live clock yet, please check your device time. Let me know if you need help with an order or FAQ!"
+  },
+  {
+    "id": 90,
+    "category": "General",
+    "question": "Can you tell me a joke?",
+    "answer": "I am mainly built for store FAQs, not comedy! But here is a quick one: Why did the package go to school? To become a little smarter delivery!"
+  },
+  {
+    "id": 91,
+    "category": "General",
+    "question": "Good job / You are helpful",
+    "answer": "Thank you! Feel free to hit the thumbs-up button below if my answer helped."
+  },
+  {
+    "id": 92,
+    "category": "General",
+    "question": "Your answer is wrong",
+    "answer": "Sorry about that! Please click the thumbs-down button so we can log it and improve our FAQs."
+  },
+  {
+    "id": 93,
+    "category": "General",
+    "question": "How does this chatbot work?",
+    "answer": "I use NLTK text preprocessing, Hinglish synonym normalization, and hybrid TF-IDF + fuzzy matching to find the best FAQ."
+  },
+  {
+    "id": 94,
+    "category": "Orders",
+    "question": "Can I change the quantity of an item after ordering?",
+    "answer": "No, order quantities cannot be edited after placement. Cancel before dispatch and place a new order."
+  },
+  {
+    "id": 95,
+    "category": "Orders",
+    "question": "Can I add another item to an existing order?",
+    "answer": "You cannot add items to a confirmed order; please place a separate order for the additional item."
+  },
+  {
+    "id": 96,
+    "category": "Orders",
+    "question": "What if I received the wrong item?",
+    "answer": "Raise a return or replacement request in 'My Orders' within 48 hours with photos of the wrong product and packaging."
+  },
+  {
+    "id": 97,
+    "category": "Orders",
+    "question": "What if an item is missing from my package?",
+    "answer": "Report a missing item in 'My Orders' within 48 hours of delivery so we can verify dispatch weight and assist you."
+  },
+  {
+    "id": 98,
+    "category": "Orders",
+    "question": "Can I place a bulk or wholesale order?",
+    "answer": "For bulk orders above 20 units, email support@example.com with the product list and delivery pin code."
+  },
+  {
+    "id": 99,
+    "category": "Orders",
+    "question": "Why is the Cancel button disabled?",
+    "answer": "Once the seller ships or dispatches your order, cancellation is disabled. You can refuse delivery or initiate a return later."
+  },
+  {
+    "id": 100,
+    "category": "Orders",
+    "question": "Can I mark my order as a gift?",
+    "answer": "Gift wrap and gift message options are shown on eligible products during checkout."
+  },
+  {
+    "id": 101,
+    "category": "Shipping",
+    "question": "How do I contact the delivery boy or courier partner?",
+    "answer": "When your order is 'Out for Delivery', the courier partner's contact number appears in 'Track Package'."
+  },
+  {
+    "id": 102,
+    "category": "Shipping",
+    "question": "Why does tracking show no updates for 2 days?",
+    "answer": "Packages in transit between hubs may not be scanned every day. Wait 24–48 hours or contact support if delayed past the estimated date."
+  },
+  {
+    "id": 103,
+    "category": "Shipping",
+    "question": "Is OTP required at the time of delivery?",
+    "answer": "Yes, high-value and select orders require a delivery OTP sent to your registered mobile number."
+  },
+  {
+    "id": 104,
+    "category": "Shipping",
+    "question": "Can I pick up my order from a warehouse or store?",
+    "answer": "Self-pickup is currently not supported; all orders are delivered to your shipping address."
+  },
+  {
+    "id": 105,
+    "category": "Returns & Refunds",
+    "question": "What does 'Quality Check Failed' mean for my return?",
+    "answer": "It means the pickup agent found missing tags, damage, or signs of use during inspection."
+  },
+  {
+    "id": 106,
+    "category": "Returns & Refunds",
+    "question": "My refund is delayed beyond 7 business days.",
+    "answer": "Check your bank statement first, then contact support@example.com with your Order ID and refund reference number."
+  },
+  {
+    "id": 107,
+    "category": "Returns & Refunds",
+    "question": "Can I return a product if I lost the original box?",
+    "answer": "Original packaging, tags, and accessories are generally required for return approval."
+  },
+  {
+    "id": 108,
+    "category": "Returns & Refunds",
+    "question": "How do I check my return pickup status?",
+    "answer": "Go to 'My Orders', open the returned item, and check the live pickup timeline."
+  },
+  {
+    "id": 109,
+    "category": "Returns & Refunds",
+    "question": "Can I return a free gift received with an order?",
+    "answer": "If you return the main item from a bundle or offer, any free promotional item must also be returned."
+  },
+  {
+    "id": 110,
+    "category": "Payments",
+    "question": "Is there a minimum order value for UPI or card payments?",
+    "answer": "No, prepaid payments via UPI, cards, and net banking work for any order value."
+  },
+  {
+    "id": 111,
+    "category": "Payments",
+    "question": "Can I switch from COD to online payment after ordering?",
+    "answer": "You can pay online at the time of delivery using the courier's UPI/QR link on eligible orders."
+  },
+  {
+    "id": 112,
+    "category": "Payments",
+    "question": "Why is Cash on Delivery not available for my order?",
+    "answer": "COD may be disabled for high-value orders (above ₹5,000), certain pin codes, or accounts with repeated refused deliveries."
+  },
+  {
+    "id": 113,
+    "category": "Payments",
+    "question": "I was charged twice for the same order.",
+    "answer": "Duplicate debits are usually auto-reversed by your bank within 3–5 business days. Share your transaction ID with support if not reversed."
+  },
+  {
+    "id": 114,
+    "category": "Payments",
+    "question": "Do you accept PhonePe, Google Pay, or Paytm?",
+    "answer": "Yes, all major UPI apps including Google Pay, PhonePe, Paytm, and BHIM are supported at checkout."
+  },
+  {
+    "id": 115,
+    "category": "Offers & Loyalty",
+    "question": "How do I get notified about upcoming sales and offers?",
+    "answer": "Enable email or push notifications in Account Settings to receive early sale alerts and coupons."
+  },
+  {
+    "id": 116,
+    "category": "Offers & Loyalty",
+    "question": "Do you offer student or first-order discounts?",
+    "answer": "First-order coupons appear automatically on the checkout page when available for new accounts."
+  },
+  {
+    "id": 117,
+    "category": "Offers & Loyalty",
+    "question": "Can I use reward points along with a coupon code?",
+    "answer": "In most cases, reward points can be combined with one eligible promo code at checkout."
+  },
+  {
+    "id": 118,
+    "category": "Account",
+    "question": "Can I have multiple delivery addresses saved?",
+    "answer": "Yes, save home, work, or other addresses in Account Settings > Saved Addresses."
+  },
+  {
+    "id": 119,
+    "category": "Account",
+    "question": "How do I unsubscribe from promotional emails?",
+    "answer": "Click 'Unsubscribe' at the bottom of any promotional email or turn off marketing alerts in Account Settings."
+  },
+  {
+    "id": 120,
+    "category": "Account",
+    "question": "Why am I logged out automatically?",
+    "answer": "Sessions expire for security after inactivity, password changes, or clearing browser cookies."
+  },
+  {
+    "id": 121,
+    "category": "Support & Policies",
+    "question": "Can I download the app on Android or iOS?",
+    "answer": "Yes, search for our official store app on the Google Play Store or Apple App Store."
+  },
+  {
+    "id": 122,
+    "category": "Support & Policies",
+    "question": "How do I check my warranty claim status?",
+    "answer": "Warranty claims are handled by the brand's authorized service centre using your downloadable GST invoice."
+  },
+  {
+    "id": 123,
+    "category": "Security",
+    "question": "How do I enable two-factor authentication (2FA)?",
+    "answer": "Go to Account Settings > Security and enable OTP-based login verification for extra protection."
+  },
+  {
+    "id": 124,
+    "category": "Orders",
+    "question": "Can I track my order using my phone number?",
+    "answer": "Yes, enter your registered mobile number or order ID on the Track Order page."
+  },
+  {
+    "id": 125,
+    "category": "Orders",
+    "question": "How do I re-order a previously bought item?",
+    "answer": "Open 'My Orders', select the past item, and click 'Buy Again'."
+  },
+  {
+    "id": 126,
+    "category": "Orders",
+    "question": "Can I split my order into multiple deliveries?",
+    "answer": "Split shipping is automatic when items come from different sellers or warehouses."
+  },
+  {
+    "id": 127,
+    "category": "Orders",
+    "question": "What does 'Order Confirmed' mean?",
+    "answer": "Your payment and order details are verified and sent to the seller for packing."
+  },
+  {
+    "id": 128,
+    "category": "Orders",
+    "question": "What does 'Packed' status mean?",
+    "answer": "The seller has packed your items and is waiting for courier pickup."
+  },
+  {
+    "id": 129,
+    "category": "Orders",
+    "question": "Can I edit the recipient name on an order?",
+    "answer": "Recipient name changes are usually not allowed after dispatch; contact support before shipping."
+  },
+  {
+    "id": 130,
+    "category": "Orders",
+    "question": "Why was my order auto-cancelled?",
+    "answer": "Orders can auto-cancel due to stock unavailability, payment timeout, or failed verification."
+  },
+  {
+    "id": 131,
+    "category": "Orders",
+    "question": "How do I download my order invoice?",
+    "answer": "Go to 'My Orders', open the order details, and tap 'Download Invoice (PDF)'."
+  },
+  {
+    "id": 132,
+    "category": "Orders",
+    "question": "Does the invoice include GST details?",
+    "answer": "Yes, standard invoices display seller GSTIN and tax breakup where applicable."
+  },
+  {
+    "id": 133,
+    "category": "Orders",
+    "question": "Can I add a GSTIN after placing an order?",
+    "answer": "GSTIN updates are generally only possible before invoice generation; check with support."
+  },
+  {
+    "id": 134,
+    "category": "Orders",
+    "question": "What if my order shows delivered but I didn't receive it?",
+    "answer": "Check with neighbors or security first, then report non-delivery in 'My Orders' within 24 hours."
+  },
+  {
+    "id": 136,
+    "category": "Orders",
+    "question": "Can I order an item that is currently 'Notify Me'?",
+    "answer": "No, you can subscribe to stock alerts and order once inventory is replenished."
+  },
+  {
+    "id": 137,
+    "category": "Orders",
+    "question": "How many items can I buy in one order?",
+    "answer": "Limits vary by product and seller; high-demand items may have per-order caps."
+  },
+  {
+    "id": 138,
+    "category": "Orders",
+    "question": "Why did my order total change at checkout?",
+    "answer": "Taxes, shipping fees, coupon eligibility, or dynamic cart pricing can update the final total."
+  },
+  {
+    "id": 139,
+    "category": "Orders",
+    "question": "Can I place an order as a guest without logging in?",
+    "answer": "Most accounts require sign-in or OTP verification so you can track orders and returns."
+  },
+  {
+    "id": 140,
+    "category": "Orders",
+    "question": "What is an order reference vs tracking ID?",
+    "answer": "Order ID identifies your purchase; tracking ID follows the courier shipment."
+  },
+  {
+    "id": 141,
+    "category": "Orders",
+    "question": "Can I archive old orders from my history?",
+    "answer": "Order history is kept for warranty and tax records, though filters can hide older items."
+  },
+  {
+    "id": 142,
+    "category": "Orders",
+    "question": "What happens if a seller cancels my order?",
+    "answer": "Any prepaid amount is refunded automatically to your original payment method."
+  },
+  {
+    "id": 143,
+    "category": "Orders",
+    "question": "How long does order confirmation SMS/email take?",
+    "answer": "It usually arrives within a few minutes; check spam folders if missing."
+  },
+  {
+    "id": 144,
+    "category": "Shipping",
+    "question": "How is shipping cost calculated?",
+    "answer": "Shipping depends on item weight, distance, order value, and active free-shipping rules."
+  },
+  {
+    "id": 145,
+    "category": "Shipping",
+    "question": "Do you offer same-day delivery?",
+    "answer": "Same-day delivery is available on select items in eligible metro pin codes."
+  },
+  {
+    "id": 146,
+    "category": "Shipping",
+    "question": "Do you offer express or next-day shipping?",
+    "answer": "Yes, eligible products show express delivery options and fees at checkout."
+  },
+  {
+    "id": 147,
+    "category": "Shipping",
+    "question": "Can I change my pin code after placing an order?",
+    "answer": "Pin code changes are not supported post-order; cancel before dispatch if needed."
+  },
+  {
+    "id": 148,
+    "category": "Shipping",
+    "question": "Why is my pin code showing 'Not Serviceable'?",
+    "answer": "Courier coverage may be temporarily paused or restricted for that area or item type."
+  },
+  {
+    "id": 149,
+    "category": "Shipping",
+    "question": "What are standard delivery working days?",
+    "answer": "Most couriers deliver Monday to Saturday; Sunday delivery depends on local hubs."
+  },
+  {
+    "id": 150,
+    "category": "Shipping",
+    "question": "Will the delivery agent call before arriving?",
+    "answer": "Many couriers call or send an SMS, though call availability varies by partner."
+  },
+  {
+    "id": 151,
+    "category": "Shipping",
+    "question": "What is a RTO (Return to Origin) shipment?",
+    "answer": "RTO happens when a package cannot be delivered and returns to the seller."
+  },
+  {
+    "id": 152,
+    "category": "Shipping",
+    "question": "Can I hold my parcel at the courier hub?",
+    "answer": "Hub holds depend on the courier policy and may require ID verification."
+  },
+  {
+    "id": 153,
+    "category": "Shipping",
+    "question": "How do I update my landmark for delivery?",
+    "answer": "Add clear landmarks in Saved Addresses before checkout or via the tracking link if supported."
+  },
+  {
+    "id": 154,
+    "category": "Shipping",
+    "question": "Are fragile items packed with extra protection?",
+    "answer": "Yes, fragile goods use protective cushioning, and you should record an unboxing video."
+  },
+  {
+    "id": 155,
+    "category": "Shipping",
+    "question": "Can liquids or batteries be shipped by air?",
+    "answer": "Certain batteries and liquids face air-transport rules and may use surface shipping."
+  },
+  {
+    "id": 156,
+    "category": "Shipping",
+    "question": "Why did my estimated delivery date change?",
+    "answer": "Transit delays, weather, or customs/hub backlogs can shift the ETA."
+  },
+  {
+    "id": 157,
+    "category": "Shipping",
+    "question": "What should I do if the outer box is torn?",
+    "answer": "You can inspect if allowed or refuse damaged parcels and contact support immediately."
+  },
+  {
+    "id": 158,
+    "category": "Shipping",
+    "question": "Do you deliver to gated communities or apartments?",
+    "answer": "Yes, include building, wing, and flat number along with security instructions."
+  },
+  {
+    "id": 159,
+    "category": "Shipping",
+    "question": "Can I get SMS alerts for every shipment step?",
+    "answer": "Yes, enable SMS/WhatsApp notifications in your account preferences if available."
+  },
+  {
+    "id": 160,
+    "category": "Shipping",
+    "question": "How long does intercity shipping usually take?",
+    "answer": "Intercity deliveries typically take 3 to 7 business days depending on distance."
+  },
+  {
+    "id": 161,
+    "category": "Shipping",
+    "question": "What is volumetric weight in shipping?",
+    "answer": "It is shipping weight calculated from package dimensions rather than actual scale weight."
+  },
+  {
+    "id": 162,
+    "category": "Shipping",
+    "question": "Can I redirect a shipment to a neighbor's address?",
+    "answer": "Address redirection is rarely supported once in transit for security reasons."
+  },
+  {
+    "id": 163,
+    "category": "Shipping",
+    "question": "Why is my tracking link not opening yet?",
+    "answer": "Tracking numbers can take a few hours after label creation to activate."
+  },
+  {
+    "id": 164,
+    "category": "Returns & Refunds",
+    "question": "How many days do I have to return an item?",
+    "answer": "Return windows vary by category (commonly 7 to 15 days from delivery); check the product page."
+  },
+  {
+    "id": 166,
+    "category": "Returns & Refunds",
+    "question": "How do I start a return request?",
+    "answer": "Go to 'My Orders', select the item, choose 'Return or Replace', and follow the prompts."
+  },
+  {
+    "id": 167,
+    "category": "Returns & Refunds",
+    "question": "How long does refund processing take after pickup?",
+    "answer": "Refunds usually initiate after pickup or quality check and reflect in 3–7 business days."
+  },
+  {
+    "id": 169,
+    "category": "Returns & Refunds",
+    "question": "Can I get a refund in cash for a COD order?",
+    "answer": "COD refunds are typically sent via UPI or bank transfer after bank/UPI verification."
+  },
+  {
+    "id": 170,
+    "category": "Returns & Refunds",
+    "question": "What is a doorstep quality check?",
+    "answer": "The pickup executive checks tags, seal, accessories, and condition before completing return."
+  },
+  {
+    "id": 171,
+    "category": "Returns & Refunds",
+    "question": "Can I exchange a product for a different size?",
+    "answer": "Yes, size exchanges are supported on eligible apparel and footwear subject to stock."
+  },
+  {
+    "id": 172,
+    "category": "Returns & Refunds",
+    "question": "What if my replacement item is also defective?",
+    "answer": "Report the issue in 'My Orders' within the return/replacement window for escalation."
+  },
+  {
+    "id": 173,
+    "category": "Returns & Refunds",
+    "question": "Do I need to keep the invoice for returns?",
+    "answer": "Keeping the digital invoice in 'My Orders' is usually enough, though printed slips help."
+  },
+  {
+    "id": 174,
+    "category": "Returns & Refunds",
+    "question": "Can I return part of a multi-item order?",
+    "answer": "Yes, individual eligible items in an order can usually be returned separately."
+  },
+  {
+    "id": 175,
+    "category": "Returns & Refunds",
+    "question": "What happens if I miss the scheduled pickup?",
+    "answer": "Reschedule from 'My Orders' or wait for the next automated pickup attempt."
+  },
+  {
+    "id": 176,
+    "category": "Returns & Refunds",
+    "question": "Why is my refund showing 'Pending' at the bank?",
+    "answer": "Inter-bank settlement batches can take a few working days after merchant initiation."
+  },
+  {
+    "id": 177,
+    "category": "Returns & Refunds",
+    "question": "Can I cancel a refund once initiated?",
+    "answer": "Once a refund is triggered to the payment gateway, it cannot be reversed."
+  },
+  {
+    "id": 178,
+    "category": "Returns & Refunds",
+    "question": "Are open-box deliveries eligible for return?",
+    "answer": "Open-box items are verified at delivery; post-delivery claims are limited to manufacturing defects."
+  },
+  {
+    "id": 179,
+    "category": "Returns & Refunds",
+    "question": "What if accessories or manuals are missing in my return?",
+    "answer": "Incomplete returns may fail quality check or incur a deduction."
+  },
+  {
+    "id": 180,
+    "category": "Returns & Refunds",
+    "question": "How do I add my UPI ID for COD refunds?",
+    "answer": "Enter and verify your UPI ID in the refund section when returning a COD order."
+  },
+  {
+    "id": 181,
+    "category": "Returns & Refunds",
+    "question": "Will bank charges or currency fees be refunded?",
+    "answer": "Third-party bank/forex fees are generally outside merchant refund control."
+  },
+  {
+    "id": 182,
+    "category": "Returns & Refunds",
+    "question": "Can I get a partial refund for a minor scratch?",
+    "answer": "Partial refunds or resolutions depend on seller policy and photo verification."
+  },
+  {
+    "id": 183,
+    "category": "Returns & Refunds",
+    "question": "How do I escalate a stuck refund ticket?",
+    "answer": "Reply to your support ticket with Order ID, payment reference, and screenshot."
+  },
+  {
+    "id": 184,
+    "category": "Payments",
+    "question": "What payment methods do you support?",
+    "answer": "We support UPI, debit/credit cards, net banking, wallets, and eligible COD/EMI options."
+  },
+  {
+    "id": 185,
+    "category": "Payments",
+    "question": "Is UPI payment safe on your store?",
+    "answer": "Yes, UPI uses encrypted gateways and never exposes your bank PIN to the merchant."
+  },
+  {
+    "id": 186,
+    "category": "Payments",
+    "question": "What is No-Cost EMI?",
+    "answer": "No-Cost EMI splits eligible purchases into monthly installments with interest offset via discount/cashback."
+  },
+  {
+    "id": 187,
+    "category": "Payments",
+    "question": "Which banks support EMI transactions?",
+    "answer": "Major credit and select debit cards from partner banks appear at checkout if eligible."
+  },
+  {
+    "id": 188,
+    "category": "Payments",
+    "question": "Why did my UPI collect request expire?",
+    "answer": "UPI requests time out if not approved in your UPI app within a few minutes."
+  },
+  {
+    "id": 189,
+    "category": "Payments",
+    "question": "Can I split payment between two cards?",
+    "answer": "Split payments across multiple cards are generally not supported at checkout."
+  },
+  {
+    "id": 190,
+    "category": "Payments",
+    "question": "What is CVV and is it safe to enter?",
+    "answer": "CVV is the 3/4-digit security code; PCI-compliant gateways process it securely."
+  },
+  {
+    "id": 191,
+    "category": "Payments",
+    "question": "Money was deducted but order failed—what now?",
+    "answer": "Failed debits usually auto-refund in 3–5 business days; keep the UTR/transaction ID."
+  },
+  {
+    "id": 192,
+    "category": "Payments",
+    "question": "What is a UTR or RRN number?",
+    "answer": "It is the unique bank reference ID used to trace UPI or bank transfers."
+  },
+  {
+    "id": 193,
+    "category": "Payments",
+    "question": "Can I pay using corporate cards?",
+    "answer": "Corporate cards work if enabled for online transactions by your issuing bank."
+  },
+  {
+    "id": 194,
+    "category": "Payments",
+    "question": "Do you charge extra for Credit Card payments?",
+    "answer": "Standard checkout does not add card surcharges unless explicitly disclosed."
+  },
+  {
+    "id": 195,
+    "category": "Payments",
+    "question": "How do I check my EMI tenure options?",
+    "answer": "Select the EMI tab on the payment screen to view available tenures and banks."
+  },
+  {
+    "id": 196,
+    "category": "Payments",
+    "question": "Can I pay with a prepaid forex card?",
+    "answer": "Acceptance depends on regional billing rules and gateway support."
+  },
+  {
+    "id": 197,
+    "category": "Payments",
+    "question": "Why is Net Banking missing for my bank?",
+    "answer": "Banks occasionally undergo maintenance or aren't listed on the active gateway."
+  },
+  {
+    "id": 198,
+    "category": "Payments",
+    "question": "How do I remove a saved card?",
+    "answer": "Go to Account Settings > Saved Payments and delete the card entry."
+  },
+  {
+    "id": 199,
+    "category": "Payments",
+    "question": "What is tokenization for saved cards?",
+    "answer": "Tokenization replaces card numbers with a secure bank-specific token for safer repeat payments."
+  },
+  {
+    "id": 200,
+    "category": "Payments",
+    "question": "Can I use wallet balance plus UPI?",
+    "answer": "Combined wallet + UPI checkout depends on the specific promotion and gateway."
+  },
+  {
+    "id": 201,
+    "category": "Payments",
+    "question": "Why did my OTP not arrive?",
+    "answer": "Check network signal, DND settings, or request a resend after the timer."
+  },
+  {
+    "id": 202,
+    "category": "Payments",
+    "question": "What does 'Payment Authorized' mean?",
+    "answer": "Your bank reserved the funds and the order is finalizing confirmation."
+  },
+  {
+    "id": 203,
+    "category": "Payments",
+    "question": "How do I get a tax receipt for EMI orders?",
+    "answer": "Your GST invoice reflects the product price; interest billing comes from your bank."
+  },
+  {
+    "id": 205,
+    "category": "Offers & Loyalty",
+    "question": "Why is my coupon code showing 'Invalid'?",
+    "answer": "It may be expired, misspelled, account-restricted, or not applicable to cart items."
+  },
+  {
+    "id": 206,
+    "category": "Offers & Loyalty",
+    "question": "Can I stack two coupon codes?",
+    "answer": "Usually only one promo code applies per order unless a campaign explicitly allows stacking."
+  },
+  {
+    "id": 207,
+    "category": "Offers & Loyalty",
+    "question": "How do cashback offers work?",
+    "answer": "Cashback credits as bank rewards, wallet balance, or store points per offer terms."
+  },
+  {
+    "id": 208,
+    "category": "Offers & Loyalty",
+    "question": "When is cashback credited after delivery?",
+    "answer": "Most cashbacks credit after the return window closes to prevent abuse."
+  },
+  {
+    "id": 209,
+    "category": "Offers & Loyalty",
+    "question": "Do flash sale prices apply to all sellers?",
+    "answer": "Flash deals often apply only to participating sellers and limited stock."
+  },
+  {
+    "id": 210,
+    "category": "Offers & Loyalty",
+    "question": "How do I earn loyalty or reward points?",
+    "answer": "Points are earned through eligible purchases, referrals, or promotional events."
+  },
+  {
+    "id": 211,
+    "category": "Offers & Loyalty",
+    "question": "How do I redeem reward points?",
+    "answer": "Toggle 'Use Points' on the checkout screen if your balance meets the minimum."
+  },
+  {
+    "id": 212,
+    "category": "Offers & Loyalty",
+    "question": "Can I transfer my reward points to another account?",
+    "answer": "Loyalty points are generally non-transferable and tied to one account."
+  },
+  {
+    "id": 213,
+    "category": "Offers & Loyalty",
+    "question": "What happens to coupons if I cancel my order?",
+    "answer": "Single-use coupons may or may not reissue depending on campaign rules."
+  },
+  {
+    "id": 214,
+    "category": "Offers & Loyalty",
+    "question": "What happens to coupons if I return my order?",
+    "answer": "Refunds reflect the net paid amount after discount; coupons usually aren't re-credited."
+  },
+  {
+    "id": 215,
+    "category": "Offers & Loyalty",
+    "question": "How do referral bonuses work?",
+    "answer": "Share your referral code; bonuses unlock after the friend completes a qualifying order."
+  },
+  {
+    "id": 216,
+    "category": "Offers & Loyalty",
+    "question": "Is there a cap on referral rewards?",
+    "answer": "Yes, seasonal or lifetime referral caps may apply."
+  },
+  {
+    "id": 217,
+    "category": "Offers & Loyalty",
+    "question": "How do bank instant discounts work?",
+    "answer": "Eligible BINs get upfront discount at payment when minimum cart value is met."
+  },
+  {
+    "id": 218,
+    "category": "Offers & Loyalty",
+    "question": "Where can I see active gift vouchers?",
+    "answer": "Check Account > Gift Cards or Vouchers for balance and expiry dates."
+  },
+  {
+    "id": 219,
+    "category": "Offers & Loyalty",
+    "question": "Can I buy a gift card with another gift card?",
+    "answer": "Usually no, gift cards must be paid with standard payment methods."
+  },
+  {
+    "id": 220,
+    "category": "Offers & Loyalty",
+    "question": "Do membership perks apply automatically?",
+    "answer": "Active memberships apply free shipping or member pricing automatically when logged in."
+  },
+  {
+    "id": 221,
+    "category": "Offers & Loyalty",
+    "question": "Can I pause or cancel a membership plan?",
+    "answer": "Manage auto-renewal in Account > Membership; refund rules depend on usage."
+  },
+  {
+    "id": 222,
+    "category": "Offers & Loyalty",
+    "question": "Why did my cart lose its discount after login?",
+    "answer": "Account-specific limits or item eligibility may re-evaluate upon sign-in."
+  },
+  {
+    "id": 223,
+    "category": "Offers & Loyalty",
+    "question": "How do price-drop alerts work?",
+    "answer": "Wishlist the item and enable notifications to get alerted if price changes."
+  },
+  {
+    "id": 224,
+    "category": "Account",
+    "question": "How do I create an account?",
+    "answer": "Click Sign Up, enter your email or mobile number, verify OTP, and set your profile."
+  },
+  {
+    "id": 225,
+    "category": "Account",
+    "question": "How do I change my registered mobile number?",
+    "answer": "Go to Account Settings > Profile, verify your current contact, and update the number."
+  },
+  {
+    "id": 226,
+    "category": "Account",
+    "question": "How do I change my email address?",
+    "answer": "Update email in Account Settings and confirm via the verification link sent to both addresses."
+  },
+  {
+    "id": 227,
+    "category": "Account",
+    "question": "I forgot my password—how do I reset it?",
+    "answer": "Click 'Forgot Password' on the login screen to receive a reset link or OTP."
+  },
+  {
+    "id": 228,
+    "category": "Account",
+    "question": "Can I merge two accounts?",
+    "answer": "Account merging is usually not supported; contact support if you have duplicate profiles."
+  },
+  {
+    "id": 229,
+    "category": "Account",
+    "question": "How do I delete my account permanently?",
+    "answer": "Request account deletion in Privacy/Account Settings; note that legal/tax records may be retained."
+  },
+  {
+    "id": 230,
+    "category": "Account",
+    "question": "Why am I not receiving login OTPs?",
+    "answer": "Wait 60 seconds, check spam/SMS blocks, or try email verification if available."
+  },
+  {
+    "id": 231,
+    "category": "Account",
+    "question": "Can I change my default delivery address?",
+    "answer": "Open Saved Addresses, set your preferred address as Default, and save."
+  },
+  {
+    "id": 232,
+    "category": "Account",
+    "question": "How do I update my profile name?",
+    "answer": "Edit your name in Account Settings > Personal Info and save changes."
+  },
+  {
+    "id": 233,
+    "category": "Account",
+    "question": "What should I do if my phone number is recycled?",
+    "answer": "Update your account contact immediately and secure login with email/2FA."
+  },
+  {
+    "id": 234,
+    "category": "Account",
+    "question": "Why does my wishlist show fewer items?",
+    "answer": "Items may have been discontinued, delisted, or removed by the seller."
+  },
+  {
+    "id": 235,
+    "category": "Account",
+    "question": "Can I share my wishlist with friends?",
+    "answer": "If shareable links are enabled on your wishlist, copy and send the link."
+  },
+  {
+    "id": 236,
+    "category": "Account",
+    "question": "How do I manage notification preferences?",
+    "answer": "Toggle email, SMS, and push alerts under Account > Notifications."
+  },
+  {
+    "id": 237,
+    "category": "Account",
+    "question": "Why is my profile picture not uploading?",
+    "answer": "Ensure the image is JPG/PNG and within the size limit, then retry."
+  },
+  {
+    "id": 238,
+    "category": "Account",
+    "question": "Can two family members share one account?",
+    "answer": "Separate accounts are recommended for independent order history, privacy, and addresses."
+  },
+  {
+    "id": 239,
+    "category": "Security",
+    "question": "How do I spot phishing emails pretending to be your store?",
+    "answer": "Check the sender domain, avoid unknown links, and verify orders directly inside the app."
+  },
+  {
+    "id": 240,
+    "category": "Security",
+    "question": "Will support ever ask for my OTP or PIN?",
+    "answer": "No, legitimate support will never ask for your OTP, CVV, password, or bank PIN."
+  },
+  {
+    "id": 241,
+    "category": "Security",
+    "question": "What should I do if I shared my OTP by mistake?",
+    "answer": "Contact your bank immediately to block cards/UPI and reset your account password."
+  },
+  {
+    "id": 242,
+    "category": "Security",
+    "question": "How do I check active login sessions?",
+    "answer": "Review signed-in devices in Account > Security if session management is available."
+  },
+  {
+    "id": 243,
+    "category": "Security",
+    "question": "How strong should my password be?",
+    "answer": "Use at least 12 characters mixing upper/lowercase letters, numbers, and symbols."
+  },
+  {
+    "id": 244,
+    "category": "Security",
+    "question": "Do you support passkeys or biometric login?",
+    "answer": "Biometric/passkey sign-in depends on your device OS and browser support."
+  },
+  {
+    "id": 245,
+    "category": "Security",
+    "question": "How do I report a fake listing or counterfeit?",
+    "answer": "Use 'Report Issue' on the product page or email support@example.com with the URL."
+  },
+  {
+    "id": 246,
+    "category": "Security",
+    "question": "Is my address shared with third parties?",
+    "answer": "Only necessary delivery details are shared with courier partners to fulfill your order."
+  },
+  {
+    "id": 247,
+    "category": "Security",
+    "question": "How do I report a scam payment link?",
+    "answer": "Do not pay; take a screenshot and report it to support and your bank/cyber portal."
+  },
+  {
+    "id": 248,
+    "category": "Security",
+    "question": "Why did I get a login alert from a new city?",
+    "answer": "Mobile IP routing can show nearby cities, or someone may have your credentials—reset password."
+  },
+  {
+    "id": 249,
+    "category": "Support & Policies",
+    "question": "What are your customer support hours?",
+    "answer": "Automated FAQ chat is 24/7; live agent hours are listed on the Help Center page."
+  },
+  {
+    "id": 250,
+    "category": "Support & Policies",
+    "question": "How do I check the status of my support ticket?",
+    "answer": "Open Help Center > My Tickets to view replies and ticket status."
+  },
+  {
+    "id": 252,
+    "category": "Support & Policies",
+    "question": "What are your terms of service?",
+    "answer": "They cover eligibility, pricing, cancellations, intellectual property, and dispute rules."
+  },
+  {
+    "id": 253,
+    "category": "Support & Policies",
+    "question": "How do I submit a complaint against a seller?",
+    "answer": "Open the order in 'My Orders' and select 'Report Seller' or contact support with evidence."
+  },
+  {
+    "id": 254,
+    "category": "Support & Policies",
+    "question": "Do you have a bug bounty or security disclosure policy?",
+    "answer": "Check our footer/security page for responsible disclosure contact details."
+  },
+  {
+    "id": 255,
+    "category": "Support & Policies",
+    "question": "How are product ratings calculated?",
+    "answer": "Ratings aggregate verified buyer reviews; weightings may adjust for spam or anomalies."
+  },
+  {
+    "id": 256,
+    "category": "Support & Policies",
+    "question": "Can I edit or delete my product review?",
+    "answer": "Go to 'My Orders' > your review to edit or remove it if permitted."
+  },
+  {
+    "id": 257,
+    "category": "Support & Policies",
+    "question": "How do I apply to become a seller?",
+    "answer": "Visit the Sell With Us page and submit business, tax, and bank verification details."
+  },
+  {
+    "id": 258,
+    "category": "Support & Policies",
+    "question": "What is the unboxing video recommendation?",
+    "answer": "Recording a continuous unedited video while opening parcels helps resolve damage/missing claims faster."
+  },
+  {
+    "id": 259,
+    "category": "General",
+    "question": "What can you help me with?",
+    "answer": "I can answer FAQs about orders, shipping, returns, refunds, payments, offers, account, and security."
+  },
+  {
+    "id": 260,
+    "category": "General",
+    "question": "Can you check my live order status directly?",
+    "answer": "This FAQ bot matches stored policies; for live order lookups, open 'My Orders'."
+  },
+  {
+    "id": 261,
+    "category": "General",
+    "question": "Why didn't you understand my typo?",
+    "answer": "Try fewer words or key terms like 'refund status', 'COD', or 'change address'."
+  },
+  {
+    "id": 262,
+    "category": "General",
+    "question": "Can I switch categories while chatting?",
+    "answer": "Yes, change the Category Filter in the sidebar anytime."
+  },
+  {
+    "id": 263,
+    "category": "General",
+    "question": "What does the confidence score mean?",
+    "answer": "It shows how closely your query matched an FAQ using TF-IDF and fuzzy similarity."
+  },
+  {
+    "id": 264,
+    "category": "General",
+    "question": "How can I suggest a new FAQ?",
+    "answer": "Ask your question—low-confidence queries can be logged for review and added to FAQs."
+  },
+  {
+    "id": 265,
+    "category": "General",
+    "question": "Are answers guaranteed to be legal advice?",
+    "answer": "No, FAQ responses are general informational summaries; refer to official terms for binding rules."
+  },
+  {
+    "id": 266,
+    "category": "General",
+    "question": "Can I use voice input in Hindi?",
+    "answer": "You can switch the speech recognizer language in app.py from en-IN to hi-IN if needed."
+  },
+  {
+    "id": 267,
+    "category": "General",
+    "question": "Why did the page reload after sending feedback?",
+    "answer": "Streamlit reruns to refresh sidebar analytics counts immediately."
+  },
+  {
+    "id": 268,
+    "category": "General",
+    "question": "How do I export my conversation?",
+    "answer": "Use 'Download Chat (.json)' or 'Download Chat (.txt)' in the sidebar."
+  },
+  {
+    "id": 269,
+    "category": "Orders",
+    "question": "Order Cancellation ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 270,
+    "category": "Orders",
+    "question": "Order Confirmation ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 271,
+    "category": "Orders",
+    "question": "Invoice Download ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 272,
+    "category": "Orders",
+    "question": "Bulk Order Approval ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 273,
+    "category": "Orders",
+    "question": "Pre-Order Release ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 274,
+    "category": "Orders",
+    "question": "Backorder Items ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 275,
+    "category": "Shipping",
+    "question": "Courier Assignment ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 276,
+    "category": "Shipping",
+    "question": "Address Verification ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 277,
+    "category": "Shipping",
+    "question": "Pin Code Delivery ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 278,
+    "category": "Shipping",
+    "question": "Express Dispatch ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 279,
+    "category": "Shipping",
+    "question": "Package Weight Mismatch ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 280,
+    "category": "Shipping",
+    "question": "Hub Transfer ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 281,
+    "category": "Returns & Refunds",
+    "question": "Return Pickup ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 282,
+    "category": "Returns & Refunds",
+    "question": "Refund Credit ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 283,
+    "category": "Returns & Refunds",
+    "question": "Size Exchange ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 284,
+    "category": "Returns & Refunds",
+    "question": "Open-Box Verification ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 285,
+    "category": "Returns & Refunds",
+    "question": "Tag Verification ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 286,
+    "category": "Returns & Refunds",
+    "question": "Restocking Fees ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 287,
+    "category": "Payments",
+    "question": "Upi Autopay ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 288,
+    "category": "Payments",
+    "question": "Card Declined Error ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 289,
+    "category": "Payments",
+    "question": "Emi Approval ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 290,
+    "category": "Payments",
+    "question": "Wallet Top-Up ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 291,
+    "category": "Payments",
+    "question": "Double Charge Reversal ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 292,
+    "category": "Payments",
+    "question": "Payment Gateway Timeout ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 293,
+    "category": "Offers & Loyalty",
+    "question": "Promo Code Eligibility ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 294,
+    "category": "Offers & Loyalty",
+    "question": "Cashback Tracking ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 295,
+    "category": "Offers & Loyalty",
+    "question": "Gift Card Balance ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 296,
+    "category": "Offers & Loyalty",
+    "question": "Loyalty Tier Upgrade ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 297,
+    "category": "Offers & Loyalty",
+    "question": "Bank Offer Terms ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 298,
+    "category": "Offers & Loyalty",
+    "question": "Flash Sale Cart ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 299,
+    "category": "Account",
+    "question": "Otp Delivery ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 300,
+    "category": "Account",
+    "question": "Profile Verification ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 301,
+    "category": "Account",
+    "question": "Saved Addresses ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 302,
+    "category": "Account",
+    "question": "Email Preferences ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 303,
+    "category": "Account",
+    "question": "Session Timeout ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 304,
+    "category": "Account",
+    "question": "Account Recovery ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 305,
+    "category": "Security",
+    "question": "Suspicious Login ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 306,
+    "category": "Security",
+    "question": "Phishing Messages ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 307,
+    "category": "Security",
+    "question": "Data Privacy ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 308,
+    "category": "Support & Policies",
+    "question": "Escalation Tickets ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 309,
+    "category": "Support & Policies",
+    "question": "Warranty Claims ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 310,
+    "category": "Support & Policies",
+    "question": "Seller Disputes ka status kaise check karein?",
+    "answer": "Aap 'My Orders' ya tracking section mein jaakar live status check kar sakte hain."
+  },
+  {
+    "id": 311,
+    "category": "Orders",
+    "question": "What is the policy for order cancellation?",
+    "answer": "Policies for order cancellation depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 312,
+    "category": "Orders",
+    "question": "What is the policy for order confirmation?",
+    "answer": "Policies for order confirmation depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 313,
+    "category": "Orders",
+    "question": "What is the policy for invoice download?",
+    "answer": "Policies for invoice download depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 314,
+    "category": "Orders",
+    "question": "What is the policy for bulk order approval?",
+    "answer": "Policies for bulk order approval depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 315,
+    "category": "Orders",
+    "question": "What is the policy for pre-order release?",
+    "answer": "Policies for pre-order release depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 316,
+    "category": "Orders",
+    "question": "What is the policy for backorder items?",
+    "answer": "Policies for backorder items depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 317,
+    "category": "Shipping",
+    "question": "What is the policy for courier assignment?",
+    "answer": "Policies for courier assignment depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 318,
+    "category": "Shipping",
+    "question": "What is the policy for address verification?",
+    "answer": "Policies for address verification depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 319,
+    "category": "Shipping",
+    "question": "What is the policy for pin code delivery?",
+    "answer": "Policies for pin code delivery depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 320,
+    "category": "Shipping",
+    "question": "What is the policy for express dispatch?",
+    "answer": "Policies for express dispatch depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 321,
+    "category": "Shipping",
+    "question": "What is the policy for package weight mismatch?",
+    "answer": "Policies for package weight mismatch depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 322,
+    "category": "Shipping",
+    "question": "What is the policy for hub transfer?",
+    "answer": "Policies for hub transfer depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 323,
+    "category": "Returns & Refunds",
+    "question": "What is the policy for return pickup?",
+    "answer": "Policies for return pickup depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 324,
+    "category": "Returns & Refunds",
+    "question": "What is the policy for refund credit?",
+    "answer": "Policies for refund credit depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 325,
+    "category": "Returns & Refunds",
+    "question": "What is the policy for size exchange?",
+    "answer": "Policies for size exchange depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 326,
+    "category": "Returns & Refunds",
+    "question": "What is the policy for open-box verification?",
+    "answer": "Policies for open-box verification depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 327,
+    "category": "Returns & Refunds",
+    "question": "What is the policy for tag verification?",
+    "answer": "Policies for tag verification depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 328,
+    "category": "Returns & Refunds",
+    "question": "What is the policy for restocking fees?",
+    "answer": "Policies for restocking fees depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 329,
+    "category": "Payments",
+    "question": "What is the policy for UPI autopay?",
+    "answer": "Policies for UPI autopay depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 330,
+    "category": "Payments",
+    "question": "What is the policy for card declined error?",
+    "answer": "Policies for card declined error depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 331,
+    "category": "Payments",
+    "question": "What is the policy for EMI approval?",
+    "answer": "Policies for EMI approval depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 332,
+    "category": "Payments",
+    "question": "What is the policy for wallet top-up?",
+    "answer": "Policies for wallet top-up depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 333,
+    "category": "Payments",
+    "question": "What is the policy for double charge reversal?",
+    "answer": "Policies for double charge reversal depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 334,
+    "category": "Payments",
+    "question": "What is the policy for payment gateway timeout?",
+    "answer": "Policies for payment gateway timeout depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 335,
+    "category": "Offers & Loyalty",
+    "question": "What is the policy for promo code eligibility?",
+    "answer": "Policies for promo code eligibility depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 336,
+    "category": "Offers & Loyalty",
+    "question": "What is the policy for cashback tracking?",
+    "answer": "Policies for cashback tracking depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 337,
+    "category": "Offers & Loyalty",
+    "question": "What is the policy for gift card balance?",
+    "answer": "Policies for gift card balance depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 338,
+    "category": "Offers & Loyalty",
+    "question": "What is the policy for loyalty tier upgrade?",
+    "answer": "Policies for loyalty tier upgrade depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 339,
+    "category": "Offers & Loyalty",
+    "question": "What is the policy for bank offer terms?",
+    "answer": "Policies for bank offer terms depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 340,
+    "category": "Offers & Loyalty",
+    "question": "What is the policy for flash sale cart?",
+    "answer": "Policies for flash sale cart depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 341,
+    "category": "Account",
+    "question": "What is the policy for OTP delivery?",
+    "answer": "Policies for OTP delivery depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 342,
+    "category": "Account",
+    "question": "What is the policy for profile verification?",
+    "answer": "Policies for profile verification depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 343,
+    "category": "Account",
+    "question": "What is the policy for saved addresses?",
+    "answer": "Policies for saved addresses depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 344,
+    "category": "Account",
+    "question": "What is the policy for email preferences?",
+    "answer": "Policies for email preferences depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 345,
+    "category": "Account",
+    "question": "What is the policy for session timeout?",
+    "answer": "Policies for session timeout depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 346,
+    "category": "Account",
+    "question": "What is the policy for account recovery?",
+    "answer": "Policies for account recovery depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 347,
+    "category": "Security",
+    "question": "What is the policy for suspicious login?",
+    "answer": "Policies for suspicious login depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 348,
+    "category": "Security",
+    "question": "What is the policy for phishing messages?",
+    "answer": "Policies for phishing messages depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 349,
+    "category": "Security",
+    "question": "What is the policy for data privacy?",
+    "answer": "Policies for data privacy depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 350,
+    "category": "Support & Policies",
+    "question": "What is the policy for escalation tickets?",
+    "answer": "Policies for escalation tickets depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 351,
+    "category": "Support & Policies",
+    "question": "What is the policy for warranty claims?",
+    "answer": "Policies for warranty claims depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 352,
+    "category": "Support & Policies",
+    "question": "What is the policy for seller disputes?",
+    "answer": "Policies for seller disputes depend on item eligibility and order state; see 'My Orders' or Help Center."
+  },
+  {
+    "id": 353,
+    "category": "Orders",
+    "question": "Why is order cancellation taking longer than usual?",
+    "answer": "order cancellation can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 354,
+    "category": "Orders",
+    "question": "Why is order confirmation taking longer than usual?",
+    "answer": "order confirmation can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 355,
+    "category": "Orders",
+    "question": "Why is invoice download taking longer than usual?",
+    "answer": "invoice download can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 356,
+    "category": "Orders",
+    "question": "Why is bulk order approval taking longer than usual?",
+    "answer": "bulk order approval can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 357,
+    "category": "Orders",
+    "question": "Why is pre-order release taking longer than usual?",
+    "answer": "pre-order release can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 358,
+    "category": "Orders",
+    "question": "Why is backorder items taking longer than usual?",
+    "answer": "backorder items can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 359,
+    "category": "Shipping",
+    "question": "Why is courier assignment taking longer than usual?",
+    "answer": "courier assignment can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 360,
+    "category": "Shipping",
+    "question": "Why is address verification taking longer than usual?",
+    "answer": "address verification can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 361,
+    "category": "Shipping",
+    "question": "Why is pin code delivery taking longer than usual?",
+    "answer": "pin code delivery can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 362,
+    "category": "Shipping",
+    "question": "Why is express dispatch taking longer than usual?",
+    "answer": "express dispatch can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 363,
+    "category": "Shipping",
+    "question": "Why is package weight mismatch taking longer than usual?",
+    "answer": "package weight mismatch can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 364,
+    "category": "Shipping",
+    "question": "Why is hub transfer taking longer than usual?",
+    "answer": "hub transfer can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 365,
+    "category": "Returns & Refunds",
+    "question": "Why is return pickup taking longer than usual?",
+    "answer": "return pickup can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 366,
+    "category": "Returns & Refunds",
+    "question": "Why is refund credit taking longer than usual?",
+    "answer": "refund credit can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 367,
+    "category": "Returns & Refunds",
+    "question": "Why is size exchange taking longer than usual?",
+    "answer": "size exchange can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 368,
+    "category": "Returns & Refunds",
+    "question": "Why is open-box verification taking longer than usual?",
+    "answer": "open-box verification can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 369,
+    "category": "Returns & Refunds",
+    "question": "Why is tag verification taking longer than usual?",
+    "answer": "tag verification can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 370,
+    "category": "Returns & Refunds",
+    "question": "Why is restocking fees taking longer than usual?",
+    "answer": "restocking fees can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 371,
+    "category": "Payments",
+    "question": "Why is UPI autopay taking longer than usual?",
+    "answer": "UPI autopay can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 372,
+    "category": "Payments",
+    "question": "Why is card declined error taking longer than usual?",
+    "answer": "card declined error can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 373,
+    "category": "Payments",
+    "question": "Why is EMI approval taking longer than usual?",
+    "answer": "EMI approval can take extra time during peak sales, bank maintenance, or verification checks."
+  },
+  {
+    "id": 375,
+    "category": "General",
+    "question": "Tum kya kar rahe ho?",
+    "answer": "Main abhi aapke sawaalon ke jawab dene ke liye ready hoon. Order, refund, ya kisi bhi FAQ ke baare mein puchhein."
+  },
+  {
+    "id": 376,
+    "category": "General",
+    "question": "What are you doing today?",
+    "answer": "I am assisting shoppers with FAQs, tracking info, feedback logging, and voice/text queries."
+  },
+  {
+    "id": 377,
+    "category": "General",
+    "question": "Are you busy right now?",
+    "answer": "Not at all! I can answer right away."
+  },
+  {
+    "id": 378,
+    "category": "General",
+    "question": "How are you feeling today?",
+    "answer": "As an AI assistant, I do not have feelings, but everything is running smoothly."
+  },
+  {
+    "id": 379,
+    "category": "General",
+    "question": "Kaise ho?",
+    "answer": "Main bilkul badhiya hoon! Aap bataiye, main kya madad kar sakta hoon?"
+  },
+  {
+    "id": 380,
+    "category": "General",
+    "question": "Good morning",
+    "answer": "Good morning! How can I help you today?"
+  },
+  {
+    "id": 381,
+    "category": "General",
+    "question": "Good afternoon",
+    "answer": "Good afternoon! Need help with an order or store policy?"
+  },
+  {
+    "id": 382,
+    "category": "General",
+    "question": "Good evening",
+    "answer": "Good evening! What can I help you with?"
+  },
+  {
+    "id": 383,
+    "category": "General",
+    "question": "Good night",
+    "answer": "Good night! Feel free to come back anytime if you need help."
+  },
+  {
+    "id": 384,
+    "category": "General",
+    "question": "Who made you?",
+    "answer": "I am a custom FAQ support chatbot built with Python, Streamlit, NLTK, and TF-IDF + fuzzy matching."
+  },
+  {
+    "id": 385,
+    "category": "General",
+    "question": "What is your name?",
+    "answer": "I am the FAQ Support Chatbot."
+  },
+  {
+    "id": 387,
+    "category": "General",
+    "question": "What should I do in 2027?",
+    "answer": "For 2027, focus on clear goals, steady skill-building, financial planning, and health habits; for store help, ask about orders or policies."
+  },
+  {
+    "id": 388,
+    "category": "General",
+    "question": "2027 mein kya karna chahiye?",
+    "answer": "2027 ke liye apne skills, career goals, savings, aur health par focus karein. Agar shopping ya order ki baat karni hai toh zaroor puchhein."
+  },
+  {
+    "id": 389,
+    "category": "General",
+    "question": "What are my plans for next year?",
+    "answer": "I do not have access to your personal calendar, so check your planner—and ask me anytime for store FAQs."
+  },
+  {
+    "id": 390,
+    "category": "General",
+    "question": "Can you predict the future?",
+    "answer": "No, I cannot predict personal or market futures, only match stored FAQs and general guidance."
+  },
+  {
+    "id": 391,
+    "category": "General",
+    "question": "What is the best career advice for 2027?",
+    "answer": "Build practical projects, keep fundamentals strong, communicate clearly, and adapt to new tools."
+  },
+  {
+    "id": 392,
+    "category": "General",
+    "question": "Should I save money in 2027?",
+    "answer": "Yes, having an emergency fund, tracking expenses, and avoiding impulse buys is generally a smart habit."
+  },
+  {
+    "id": 393,
+    "category": "General",
+    "question": "How do I stay motivated?",
+    "answer": "Break big goals into small daily tasks, track progress, and take short breaks."
+  },
+  {
+    "id": 394,
+    "category": "General",
+    "question": "I am bored",
+    "answer": "Want to test a tricky FAQ, check a policy, or export your chat history?"
+  },
+  {
+    "id": 395,
+    "category": "General",
+    "question": "I am stressed",
+    "answer": "Take a few slow breaths and step away from the screen for a minute; I will be here when you are ready."
+  },
+  {
+    "id": 396,
+    "category": "General",
+    "question": "Can you motivate me?",
+    "answer": "You do not need perfection to start—just finish the next small step today."
+  },
+  {
+    "id": 397,
+    "category": "General",
+    "question": "Do you sleep?",
+    "answer": "No, I stay online 24/7 whenever the app is running."
+  },
+  {
+    "id": 398,
+    "category": "General",
+    "question": "Do you eat food?",
+    "answer": "No, I run on code and data, not snacks."
+  },
+  {
+    "id": 399,
+    "category": "General",
+    "question": "What is your favorite color?",
+    "answer": "Probably clean dark-mode slate and teal."
+  },
+  {
+    "id": 400,
+    "category": "General",
+    "question": "Do you have friends?",
+    "answer": "Only the other functions and modules in this codebase!"
+  },
+  {
+    "id": 401,
+    "category": "General",
+    "question": "Can you sing a song?",
+    "answer": "I cannot play audio songs here, but I can still answer your FAQs."
+  },
+  {
+    "id": 402,
+    "category": "General",
+    "question": "Tell me a fun fact",
+    "answer": "Honey never spoils if kept sealed in airtight containers."
+  },
+  {
+    "id": 403,
+    "category": "General",
+    "question": "Explain AI in one line",
+    "answer": "AI uses data and algorithms to recognize patterns, answer questions, and automate tasks."
+  },
+  {
+    "id": 404,
+    "category": "General",
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF is a text-scoring method that highlights important words in queries and documents."
+  },
+  {
+    "id": 405,
+    "category": "General",
+    "question": "Why did you say sorry?",
+    "answer": "I apologize if a match was off—try rephrasing or use the thumbs-down button to log it."
+  },
+  {
+    "id": 406,
+    "category": "General",
+    "question": "Are you smart?",
+    "answer": "I am good at fast FAQ lookup, though I still rely on the knowledge base provided to me."
+  },
+  {
+    "id": 407,
+    "category": "General",
+    "question": "Can you write code?",
+    "answer": "This app is focused on FAQ support, though general coding help is possible in a chat assistant."
+  },
+  {
+    "id": 408,
+    "category": "General",
+    "question": "What happens if I type gibberish?",
+    "answer": "I will log low-confidence queries if enabled and show the closest FAQ suggestions."
+  },
+  {
+    "id": 409,
+    "category": "General",
+    "question": "Can I test you with typos?",
+    "answer": "Yes! Hybrid fuzzy matching helps handle minor spelling mistakes."
+  },
+  {
+    "id": 410,
+    "category": "General",
+    "question": "Do you understand Hinglish?",
+    "answer": "Yes, common Hinglish words and phrases are supported alongside English."
+  },
+  {
+    "id": 411,
+    "category": "General",
+    "question": "Can I speak in Hindi?",
+    "answer": "Yes, you can try Hindi keywords or switch the recognizer language in app.py if needed."
+  },
+  {
+    "id": 412,
+    "category": "General",
+    "question": "Why is my voice transcript wrong?",
+    "answer": "Background noise, fast speech, or accents can affect recognition—edit the box before pressing Enter."
+  },
+  {
+    "id": 413,
+    "category": "General",
+    "question": "How do I stop the mic?",
+    "answer": "Click the stop/finish control on the audio recorder widget after speaking."
+  },
+  {
+    "id": 414,
+    "category": "General",
+    "question": "Can I edit voice text before sending?",
+    "answer": "Yes, the recognized text appears in the input box so you can fix it and press Enter."
+  },
+  {
+    "id": 415,
+    "category": "General",
+    "question": "Why didn't Enter send my message?",
+    "answer": "Make sure the cursor is inside the input box and the text is not empty."
+  },
+  {
+    "id": 416,
+    "category": "General",
+    "question": "Where is the Clear Chat button?",
+    "answer": "Open the left sidebar and scroll down to find Clear Chat."
+  },
+  {
+    "id": 417,
+    "category": "General",
+    "question": "Where are feedback stats shown?",
+    "answer": "Check the Feedback Analytics section in the left sidebar."
+  },
+  {
+    "id": 418,
+    "category": "General",
+    "question": "How do I reset analytics?",
+    "answer": "In the sidebar, check 'Confirm analytics reset' and click 'Reset Analytics'."
+  },
+  {
+    "id": 419,
+    "category": "General",
+    "question": "Will Reset Analytics delete my chat?",
+    "answer": "No, it clears feedback and unanswered log files; use Clear Chat for messages."
+  },
+  {
+    "id": 420,
+    "category": "General",
+    "question": "What is a confidence threshold?",
+    "answer": "It is the minimum similarity score required before returning a direct FAQ match."
+  },
+  {
+    "id": 421,
+    "category": "General",
+    "question": "Should I lower or raise the threshold?",
+    "answer": "Lower it for broader matches; raise it if you want stricter answers."
+  },
+  {
+    "id": 422,
+    "category": "General",
+    "question": "Can I filter by category?",
+    "answer": "Yes, use the Category Filter dropdown in the sidebar."
+  },
+  {
+    "id": 423,
+    "category": "General",
+    "question": "What is JSONL?",
+    "answer": "JSONL stores one JSON object per line, which makes append-only logging simple."
+  },
+  {
+    "id": 424,
+    "category": "General",
+    "question": "What is the weather like?",
+    "answer": "I do not have live weather access; check your local weather app."
+  },
+  {
+    "id": 425,
+    "category": "General",
+    "question": "Aaj mausam kaisa hai?",
+    "answer": "Mere paas live weather data nahi hai, aap weather app check kar sakte hain."
+  },
+  {
+    "id": 426,
+    "category": "General",
+    "question": "What is today's date?",
+    "answer": "Check your system clock or calendar for the exact date."
+  },
+  {
+    "id": 427,
+    "category": "General",
+    "question": "Is it a holiday today?",
+    "answer": "Holiday schedules depend on your region and organization."
+  },
+  {
+    "id": 428,
+    "category": "General",
+    "question": "Can you help me study?",
+    "answer": "I can summarize concepts, though my primary role here is store FAQs."
+  },
+  {
+    "id": 429,
+    "category": "General",
+    "question": "How do I focus better?",
+    "answer": "Use 25-minute focus blocks, silence notifications, and list one priority task."
+  },
+  {
+    "id": 430,
+    "category": "General",
+    "question": "How do I learn Python faster?",
+    "answer": "Build small projects, read tracebacks carefully, and practice daily."
+  },
+  {
+    "id": 431,
+    "category": "General",
+    "question": "What is a good daily routine?",
+    "answer": "Consistent sleep, hydration, focused work blocks, and short movement breaks."
+  },
+  {
+    "id": 432,
+    "category": "General",
+    "question": "Should I buy now or wait?",
+    "answer": "Compare prices, check return policies, and buy only if you need it."
+  },
+  {
+    "id": 433,
+    "category": "General",
+    "question": "Is a sale coming soon?",
+    "answer": "I do not have unreleased sale dates; check banners or notifications."
+  },
+  {
+    "id": 434,
+    "category": "Orders",
+    "question": "Can I check delivery by city?",
+    "answer": "Enter your pin code at checkout or on the product page to check availability."
+  },
+  {
+    "id": 435,
+    "category": "Orders",
+    "question": "What if my order is stuck?",
+    "answer": "Wait a few hours for hub updates or contact support with your Order ID."
+  },
+  {
+    "id": 436,
+    "category": "Orders",
+    "question": "Can I add delivery notes?",
+    "answer": "Add landmark or gate instructions in your saved address details."
+  },
+  {
+    "id": 437,
+    "category": "Orders",
+    "question": "Do you send WhatsApp updates?",
+    "answer": "Notification channels depend on your account preferences and opt-ins."
+  },
+  {
+    "id": 438,
+    "category": "Orders",
+    "question": "Can I print two copies of my invoice?",
+    "answer": "Yes, download the invoice PDF from 'My Orders' and print as needed."
+  },
+  {
+    "id": 439,
+    "category": "Shipping",
+    "question": "Do you deliver on rainy days?",
+    "answer": "Couriers try to deliver safely, though severe weather can cause delays."
+  },
+  {
+    "id": 440,
+    "category": "Shipping",
+    "question": "Can I change my delivery time?",
+    "answer": "Time-slot edits depend on the courier and order stage."
+  },
+  {
+    "id": 441,
+    "category": "Shipping",
+    "question": "Why is my parcel at another city?",
+    "answer": "Hub routing often moves parcels through regional sorting centers."
+  },
+  {
+    "id": 442,
+    "category": "Shipping",
+    "question": "Is signature required?",
+    "answer": "Some high-value shipments require a signature or OTP."
+  },
+  {
+    "id": 443,
+    "category": "Returns & Refunds",
+    "question": "How do I pack a return?",
+    "answer": "Place the item, tags, accessories, and invoice copy securely in outer packaging."
+  },
+  {
+    "id": 444,
+    "category": "Returns & Refunds",
+    "question": "Can I return opened electronics?",
+    "answer": "Usually only if defective or eligible under seller replacement terms."
+  },
+  {
+    "id": 445,
+    "category": "Returns & Refunds",
+    "question": "What if the pickup agent is late?",
+    "answer": "Check 'My Orders' for rescheduling or contact support."
+  },
+  {
+    "id": 446,
+    "category": "Returns & Refunds",
+    "question": "Do you offer instant refunds?",
+    "answer": "Instant refunds appear on select eligible accounts or return methods."
+  },
+  {
+    "id": 447,
+    "category": "Payments",
+    "question": "Is UPI Lite supported?",
+    "answer": "Support depends on the payment gateway and bank limits."
+  },
+  {
+    "id": 448,
+    "category": "Payments",
+    "question": "Can I pay with RuPay card?",
+    "answer": "Yes, if RuPay online transactions are enabled on your card."
+  },
+  {
+    "id": 449,
+    "category": "Payments",
+    "question": "Why did my bank deduct tax?",
+    "answer": "Applicable GST is shown in the checkout summary and invoice."
+  },
+  {
+    "id": 450,
+    "category": "Payments",
+    "question": "Can I save multiple UPI IDs?",
+    "answer": "You can usually enter or select your preferred UPI ID during checkout or refund setup."
+  },
+  {
+    "id": 451,
+    "category": "Offers & Loyalty",
+    "question": "Do coupons work on sale items?",
+    "answer": "Some coupons exclude already discounted or flash-deal items."
+  },
+  {
+    "id": 452,
+    "category": "Offers & Loyalty",
+    "question": "How long is a promo code valid?",
+    "answer": "Check the offer terms for exact start and expiry timestamps."
+  },
+  {
+    "id": 453,
+    "category": "Offers & Loyalty",
+    "question": "Can I gift store credit?",
+    "answer": "Gift vouchers can be shared if the platform supports gifting."
+  },
+  {
+    "id": 454,
+    "category": "Account",
+    "question": "How do I switch accounts?",
+    "answer": "Log out from the profile menu and sign in with the other account."
+  },
+  {
+    "id": 455,
+    "category": "Account",
+    "question": "Why is my email unverified?",
+    "answer": "Check spam/promotions for the verification link or request a new one."
+  },
+  {
+    "id": 456,
+    "category": "Account",
+    "question": "Can I use a nickname?",
+    "answer": "Yes, you can update your display name in profile settings if allowed."
+  },
+  {
+    "id": 457,
+    "category": "Security",
+    "question": "How do I avoid fake links?",
+    "answer": "Open the official app or bookmark directly instead of clicking random messages."
+  },
+  {
+    "id": 458,
+    "category": "Security",
+    "question": "Should I reuse passwords?",
+    "answer": "No, use a unique password for each account."
+  },
+  {
+    "id": 459,
+    "category": "Support & Policies",
+    "question": "Where can I read refund rules?",
+    "answer": "Check the Returns & Refunds policy link in the app or Help Center."
+  },
+  {
+    "id": 460,
+    "category": "Support & Policies",
+    "question": "How do I attach photos to a ticket?",
+    "answer": "Use the upload option inside Help Center or reply to your support email."
+  },
+  {
+    "id": 461,
+    "category": "General",
+    "question": "Thanks for your help",
+    "answer": "You are welcome! Let me know if anything else comes up."
+  },
+  {
+    "id": 462,
+    "category": "General",
+    "question": "Shukriya",
+    "answer": "Aapka swagat hai! Koi aur sawaal ho toh zaroor puchhein."
+  },
+  {
+    "id": 463,
+    "category": "General",
+    "question": "Bye",
+    "answer": "Goodbye! Have a great day ahead."
+  },
+  {
+    "id": 464,
+    "category": "General",
+    "question": "See you later",
+    "answer": "See you soon! Ask anytime if you need help."
+  },
+  {
+    "id": 465,
+    "category": "General",
+    "question": "Okay got it",
+    "answer": "Great! Ready whenever you have your next question."
+  },
+  {
+    "id": 466,
+    "category": "General",
+    "question": "Makes sense",
+    "answer": "Glad that helped. Anything else to check?"
+  },
+  {
+    "id": 467,
+    "category": "General",
+    "question": "Wait a second",
+    "answer": "Sure, take your time."
+  },
+  {
+    "id": 468,
+    "category": "General",
+    "question": "Hold on",
+    "answer": "No rush—I am right here."
+  },
+  {
+    "id": 469,
+    "category": "General",
+    "question": "Never mind",
+    "answer": "No problem at all! Ask whenever you are ready."
+  },
+  {
+    "id": 470,
+    "category": "General",
+    "question": "Test",
+    "answer": "Loud and clear—the FAQ bot is responding."
+  },
+  {
+    "id": 471,
+    "category": "General",
+    "question": "Ping",
+    "answer": "Pong! Ready for your question."
+  },
+  {
+    "id": 472,
+    "category": "General",
+    "question": "Help",
+    "answer": "Ask about orders, shipping, returns, refunds, payments, coupons, or account settings."
+  },
+  {
+    "id": 473,
+    "category": "General",
+    "question": "Menu",
+    "answer": "Categories: Orders, Shipping, Returns & Refunds, Payments, Offers & Loyalty, Account, Security, General."
+  },
+  {
+    "id": 519,
+    "category": "Orders",
+    "question": "Mera order kahan hai?",
+    "answer": "Aap 'My Orders' mein jaakar apna live order status check kar sakte hain."
+  },
+  {
+    "id": 520,
+    "category": "Orders",
+    "question": "Main apna order kaise cancel karun?",
+    "answer": "Dispatch hone se pehle 'My Orders' mein jaakar order cancel kiya ja sakta hai."
+  },
+  {
+    "id": 521,
+    "category": "Orders",
+    "question": "Order ka invoice kaise download karein?",
+    "answer": "'My Orders' mein order open karein aur Invoice (PDF) download karein."
+  },
+  {
+    "id": 522,
+    "category": "Orders",
+    "question": "Kya main order ke baad address change kar sakta hoon?",
+    "answer": "Dispatch se pehle support se contact karein; ship hone ke baad address badalna mushkil hota hai."
+  },
+  {
+    "id": 523,
+    "category": "Orders",
+    "question": "Order confirm hone ke baad item kaise add karein?",
+    "answer": "Confirmed order mein naya item add nahi hota; uske liye alag order karein."
+  },
+  {
+    "id": 524,
+    "category": "Orders",
+    "question": "Delivered dikha raha hai par parcel nahi mila.",
+    "answer": "Aas-pados ya security se check karein aur 24 ghante mein 'My Orders' mein report karein."
+  },
+  {
+    "id": 525,
+    "category": "Shipping",
+    "question": "Delivery mein kitne din lagte hain?",
+    "answer": "Aam taur par 3 se 7 working days lagte hain, pincode ke hisaab se."
+  },
+  {
+    "id": 526,
+    "category": "Shipping",
+    "question": "Kya delivery free hai?",
+    "answer": "Order value aur active offers ke hisaab se free shipping milti hai."
+  },
+  {
+    "id": 527,
+    "category": "Shipping",
+    "question": "Kya cash on delivery (COD) available hai?",
+    "answer": "Haan, select pincodes aur order limits par COD available hai."
+  },
+  {
+    "id": 528,
+    "category": "Shipping",
+    "question": "Delivery boy ka number kaise milega?",
+    "answer": "'Out for Delivery' hone par tracking page mein contact/update dikhta hai."
+  },
+  {
+    "id": 529,
+    "category": "Shipping",
+    "question": "Mera pincode non-serviceable kyun dikha raha hai?",
+    "answer": "Us area ya category mein courier service temporarily paused ho sakti hai."
+  },
+  {
+    "id": 530,
+    "category": "Shipping",
+    "question": "Kya Sunday ko delivery hoti hai?",
+    "answer": "Yeh local hub aur courier partner par depend karta hai."
+  },
+  {
+    "id": 531,
+    "category": "Returns & Refunds",
+    "question": "Return kaise karein?",
+    "answer": "'My Orders' mein item select karein aur Return/Replace request raise karein."
+  },
+  {
+    "id": 532,
+    "category": "Returns & Refunds",
+    "question": "Refund aane mein kitna time lagta hai?",
+    "answer": "Pickup ya quality check ke baad aam taur par 3–7 working days lagte hain."
+  },
+  {
+    "id": 533,
+    "category": "Returns & Refunds",
+    "question": "Kya return pickup free hai?",
+    "answer": "Defective, damaged ya wrong item par pickup aam taur par free hota hai."
+  },
+  {
+    "id": 534,
+    "category": "Returns & Refunds",
+    "question": "COD order ka refund kahan aayega?",
+    "answer": "Verified UPI ID ya bank account mein refund bheja jata hai."
+  },
+  {
+    "id": 535,
+    "category": "Returns & Refunds",
+    "question": "Return request reject kyun hui?",
+    "answer": "Tags/box missing, usage marks, ya return window expire hona reason ho sakta hai."
+  },
+  {
+    "id": 536,
+    "category": "Returns & Refunds",
+    "question": "Kya size exchange ho sakta hai?",
+    "answer": "Haan, eligible apparel aur footwear par stock ke hisaab se exchange milta hai."
+  },
+  {
+    "id": 537,
+    "category": "Payments",
+    "question": "Kaun-kaun se payment methods chalte hain?",
+    "answer": "UPI, debit/credit cards, net banking, wallets, aur eligible orders par COD/EMI."
+  },
+  {
+    "id": 538,
+    "category": "Payments",
+    "question": "Paise kat gaye par order fail ho gaya.",
+    "answer": "Bank aam taur par 3–5 working days mein auto-refund kar deta hai; UTR save rakhein."
+  },
+  {
+    "id": 539,
+    "category": "Payments",
+    "question": "No-cost EMI kya hai?",
+    "answer": "Ismein interest ka effect discount ya cashback ke through adjust kiya jata hai."
+  },
+  {
+    "id": 540,
+    "category": "Payments",
+    "question": "Online payment decline kyun hua?",
+    "answer": "Limit, balance, OTP timeout, ya bank server downtime ki wajah se ho sakta hai."
+  },
+  {
+    "id": 541,
+    "category": "Payments",
+    "question": "Kya main saved card remove kar sakta hoon?",
+    "answer": "Account Settings > Saved Payments mein jaakar card hataaya ja sakta hai."
+  },
+  {
+    "id": 542,
+    "category": "Offers & Loyalty",
+    "question": "Coupon code kaise lagayein?",
+    "answer": "Cart ya checkout mein 'Apply Coupon' box mein code enter karein."
+  },
+  {
+    "id": 543,
+    "category": "Offers & Loyalty",
+    "question": "Coupon invalid kyun dikha raha hai?",
+    "answer": "Code expire ho sakta hai ya cart ke items par applicable nahi hoga."
+  },
+  {
+    "id": 544,
+    "category": "Offers & Loyalty",
+    "question": "Kya do coupons ek saath lag sakte hain?",
+    "answer": "Aam taur par ek order mein ek hi coupon apply hota hai."
+  },
+  {
+    "id": 545,
+    "category": "Offers & Loyalty",
+    "question": "Cashback kab milta hai?",
+    "answer": "Return window close hone ke baad cashback credit hota hai."
+  },
+  {
+    "id": 546,
+    "category": "Account",
+    "question": "Password bhool gaya hoon, kaise reset karun?",
+    "answer": "Login screen par 'Forgot Password' se OTP ya reset link mangwayein."
+  },
+  {
+    "id": 547,
+    "category": "Account",
+    "question": "Registered mobile number kaise badlein?",
+    "answer": "Account Settings > Profile mein verification ke baad number update karein."
+  },
+  {
+    "id": 548,
+    "category": "Account",
+    "question": "Login OTP kyun nahi aa raha hai?",
+    "answer": "Network/DND check karein, 60 seconds wait karein, ya resend karein."
+  },
+  {
+    "id": 549,
+    "category": "Account",
+    "question": "Account permanently delete kaise karein?",
+    "answer": "Privacy/Account Settings se deletion request bheji ja sakti hai."
+  },
+  {
+    "id": 550,
+    "category": "Security",
+    "question": "Kya support team OTP ya PIN maangti hai?",
+    "answer": "Nahi, genuine support kabhi OTP, CVV, password, ya PIN nahi maangta."
+  },
+  {
+    "id": 551,
+    "category": "Security",
+    "question": "Galti se OTP share ho jaye toh kya karein?",
+    "answer": "Turant bank se card/UPI block karwayein aur password change karein."
+  },
+  {
+    "id": 552,
+    "category": "Security",
+    "question": "Fake link ya scam ki complaint kaise karein?",
+    "answer": "Payment na karein, screenshot lein, aur support + cyber portal par report karein."
+  },
+  {
+    "id": 553,
+    "category": "Support & Policies",
+    "question": "Customer support kab available hai?",
+    "answer": "Chatbot 24/7 chalta hai; live agent hours Help Center mein dekhein."
+  },
+  {
+    "id": 554,
+    "category": "Support & Policies",
+    "question": "Support ticket ka status kaise dekhein?",
+    "answer": "Help Center > My Tickets mein jaakar replies aur status check karein."
+  },
+  {
+    "id": 556,
+    "category": "General",
+    "question": "Aapka naam kya hai?",
+    "answer": "Main FAQ Support Chatbot hoon."
+  },
+  {
+    "id": 557,
+    "category": "General",
+    "question": "Kya aap Hinglish samajhte hain?",
+    "answer": "Haan, main Hinglish aur English ke common sawaalon ke jawab de sakta hoon."
+  },
+  {
+    "id": 559,
+    "category": "General",
+    "question": "Chat history kaise download karein?",
+    "answer": "Sidebar se 'Download Chat (.json)' ya 'Download Chat (.txt)' choose karein."
+  },
+  {
+    "id": 560,
+    "category": "General",
+    "question": "Analytics reset kaise karein?",
+    "answer": "Sidebar mein 'Confirm analytics reset' tick karke 'Reset Analytics' dabayein."
+  },
+  {
+    "id": 561,
+    "category": "General",
+    "question": "Voice input Hindi/Hinglish mein kaise chalayein?",
+    "answer": "Zaroorat ho toh `app.py` mein speech recognizer ki language `hi-IN` ya `en-IN` set karein."
+  },
+  {
+    "id": 562,
+    "category": "General",
+    "question": "Dhanyawad",
+    "answer": "Aapka swagat hai! Koi aur sawaal ho toh zaroor puchhein."
+  },
+  {
+    "id": 563,
+    "category": "General",
+    "question": "Alvida",
+    "answer": "Alvida! Aapka din accha rahe."
+  },
+  {
+    "id": 564,
+    "category": "Orders",
+    "question": "Can I cancel after it says out for delivery?",
+    "answer": "Usually no once out for delivery; you can refuse at doorstep or request a return after delivery."
+  },
+  {
+    "id": 565,
+    "category": "Orders",
+    "question": "Out for delivery ke baad cancel ho sakta hai?",
+    "answer": "Aam taur par nahi; aap delivery refuse kar sakte hain ya receive karke return daal sakte hain."
+  },
+  {
+    "id": 566,
+    "category": "Orders",
+    "question": "Wrong product delivered what should I do?",
+    "answer": "Upload clear photos and an unboxing video in 'My Orders' under Return/Replace."
+  },
+  {
+    "id": 567,
+    "category": "Orders",
+    "question": "Galat saman aa gaya hai kya karun?",
+    "answer": "'My Orders' mein jaakar photos aur unboxing video ke saath Return/Replace request karein."
+  },
+  {
+    "id": 568,
+    "category": "Orders",
+    "question": "Missing item inside sealed box",
+    "answer": "Report the missing item within 24–48 hours in 'My Orders' with box and invoice photos."
+  },
+  {
+    "id": 569,
+    "category": "Orders",
+    "question": "Box ke andar ek item kam hai",
+    "answer": "24–48 ghante ke andar box aur invoice ki photo ke saath 'My Orders' mein report karein."
+  },
+  {
+    "id": 570,
+    "category": "Shipping",
+    "question": "Delivery delayed beyond estimated date",
+    "answer": "Check the latest hub scan; if delayed past the window, raise a ticket with your Order ID."
+  },
+  {
+    "id": 571,
+    "category": "Shipping",
+    "question": "Estimated date nikal gayi par order nahi aaya",
+    "answer": "Tracking scan check karein aur delay zyada ho toh Order ID ke saath support ticket banayein."
+  },
+  {
+    "id": 572,
+    "category": "Shipping",
+    "question": "Can I pick up from warehouse directly?",
+    "answer": "Warehouse pickup is generally not supported; shipments go through courier hubs."
+  },
+  {
+    "id": 573,
+    "category": "Returns & Refunds",
+    "question": "Refund received less than order amount",
+    "answer": "Check for shipping fees, platform charges, or partial-return adjustments on the credit note."
+  },
+  {
+    "id": 574,
+    "category": "Returns & Refunds",
+    "question": "Refund kam aaya hai kyun?",
+    "answer": "Shipping fee, convenience charge, ya partial return adjustment ki wajah se amount kam ho sakta hai."
+  },
+  {
+    "id": 575,
+    "category": "Returns & Refunds",
+    "question": "Pickup executive didn't show up",
+    "answer": "Reschedule pickup from 'My Orders' or contact support to re-assign a slot."
+  },
+  {
+    "id": 576,
+    "category": "Payments",
+    "question": "UPI autopay mandate how to cancel?",
+    "answer": "Open your UPI app > Autopay/Mandates and revoke the mandate; future billing stops."
+  },
+  {
+    "id": 577,
+    "category": "Payments",
+    "question": "EMI pre-closure rules",
+    "answer": "Pre-closure charges and eligibility depend on your card-issuing bank, not the store."
+  },
+  {
+    "id": 578,
+    "category": "Offers & Loyalty",
+    "question": "Coupon applied in cart but discount vanished at payment",
+    "answer": "Check payment-method exclusions or cart-item eligibility on the final review screen."
+  },
+  {
+    "id": 579,
+    "category": "Account",
+    "question": "Locked out after too many OTP tries",
+    "answer": "Wait for the cooldown timer (often 15–30 minutes) before requesting a new OTP."
+  },
+  {
+    "id": 580,
+    "category": "Account",
+    "question": "Too many OTP tries se account lock ho gaya",
+    "answer": "Cooldown timer khatam hone ka wait karein (aksar 15–30 min), phir dobara try karein."
+  },
+  {
+    "id": 581,
+    "category": "Security",
+    "question": "Received fake delivery SMS with payment link",
+    "answer": "Do not click or pay; verify tracking only inside the official app or website."
+  },
+  {
+    "id": 582,
+    "category": "Support & Policies",
+    "question": "How long to resolve an escalation?",
+    "answer": "Standard escalations usually take 24–72 hours depending on courier/bank verification."
+  },
+  {
+    "id": 583,
+    "category": "General",
+    "question": "Bot not matching my question",
+    "answer": "Try shorter keywords, switch Category Filter to All, or lower Confidence Threshold slightly."
+  },
+  {
+    "id": 584,
+    "category": "General",
+    "question": "Sawaal match nahi ho raha kya karun?",
+    "answer": "Short keywords use karein, Category Filter ko All rakhein, ya threshold thoda kam karein."
+  },
+  {
+    "id": 585,
+    "category": "General",
+    "question": "How to export chat for submission?",
+    "answer": "Use 'Download Chat (.json)' or 'Download Chat (.txt)' in the sidebar."
+  },
+  {
+    "id": 586,
+    "category": "General",
+    "question": "Voice input mic permission denied",
+    "answer": "Allow microphone access in browser site settings and reload the page."
+  },
+  {
+    "id": 587,
+    "category": "General",
+    "question": "Mic permission block hai kaise on karun?",
+    "answer": "Browser address bar ke lock/site settings mein Microphone Allow karein aur reload karein."
+  },
+  {
+    "id": 588,
+    "category": "General",
+    "question": "Does this bot store passwords?",
+    "answer": "No, this FAQ chatbot does not collect or store passwords or card details."
+  },
+  {
+    "id": 589,
+    "category": "General",
+    "question": "Can I ask about warranty?",
+    "answer": "Yes, check product-page warranty terms or ask about warranty claims and service centers."
+  },
+  {
+    "id": 590,
+    "category": "General",
+    "question": "Warranty claim kaise hota hai?",
+    "answer": "Invoice aur serial number ke saath brand service center ya support se contact karein."
+  },
+  {
+    "id": 591,
+    "category": "General",
+    "question": "Bulk order discount available?",
+    "answer": "Bulk/B2B inquiries depend on seller stock and require contacting support or sales."
+  },
+  {
+    "id": 592,
+    "category": "General",
+    "question": "Gift wrap option available?",
+    "answer": "Gift wrapping depends on the product and pin code at checkout."
+  },
+  {
+    "id": 593,
+    "category": "General",
+    "question": "International shipping available?",
+    "answer": "Shipping availability depends on active regions; check pin-code serviceability at checkout."
+  },
+  {
+    "id": 594,
+    "category": "General",
+    "question": "Yo",
+    "answer": "Hey! How can I help with your orders, refunds, or FAQs?"
+  },
+  {
+    "id": 595,
+    "category": "General",
+    "question": "Sup",
+    "answer": "All good here—what do you need help with today?"
+  },
+  {
+    "id": 596,
+    "category": "General",
+    "question": "Hey there",
+    "answer": "Hi! Ask me about shipping, payments, returns, or anything else."
+  },
+  {
+    "id": 597,
+    "category": "General",
+    "question": "Namaste",
+    "answer": "Namaste! Bataiye, main aapki kya madad kar sakta hoon?"
+  },
+  {
+    "id": 598,
+    "category": "General",
+    "question": "Kya haal hai?",
+    "answer": "Sab badhiya! Aap apna sawaal puchhiye."
+  },
+  {
+    "id": 599,
+    "category": "General",
+    "question": "Are you alive?",
+    "answer": "Running on Python and ready whenever you need me."
+  },
+  {
+    "id": 600,
+    "category": "General",
+    "question": "Who are you?",
+    "answer": "I am an FAQ Support Chatbot designed to answer store policies and common questions."
+  },
+  {
+    "id": 602,
+    "category": "General",
+    "question": "How do I talk to a human?",
+    "answer": "Use the Help Center or My Tickets section to request a live support agent."
+  },
+  {
+    "id": 603,
+    "category": "General",
+    "question": "Live agent se kaise baat karein?",
+    "answer": "Help Center ya My Tickets mein jaakar support request raise karein."
+  },
+  {
+    "id": 604,
+    "category": "General",
+    "question": "Give me a quick summary",
+    "answer": "Orders, shipping, returns, refunds, payments, coupons, account, and security FAQs are covered."
+  },
+  {
+    "id": 605,
+    "category": "General",
+    "question": "I need help urgently",
+    "answer": "For urgent payment or account issues, contact your bank/support directly with your Order ID."
+  },
+  {
+    "id": 606,
+    "category": "General",
+    "question": "This answer is wrong",
+    "answer": "Click 👎 under the reply to log the gap, and rephrase with key terms."
+  },
+  {
+    "id": 607,
+    "category": "General",
+    "question": "Ye jawab galat hai",
+    "answer": "Reply ke neeche 👎 dabayein taaki log save ho, aur keywords ke saath dobara puchhein."
+  },
+  {
+    "id": 608,
+    "category": "General",
+    "question": "Awesome",
+    "answer": "Glad to hear that! Anything else I can check?"
+  },
+  {
+    "id": 609,
+    "category": "General",
+    "question": "Cool",
+    "answer": "Great—let me know your next question."
+  },
+  {
+    "id": 610,
+    "category": "General",
+    "question": "Hmm",
+    "answer": "Want me to show sample questions or filter by a category?"
+  },
+  {
+    "id": 611,
+    "category": "General",
+    "question": "Can you repeat that?",
+    "answer": "Scroll up in the chat window to review the previous answer or export it as .txt."
+  },
+  {
+    "id": 612,
+    "category": "General",
+    "question": "Start over",
+    "answer": "Click 'Clear Chat' in the sidebar to reset the conversation."
+  },
+  {
+    "id": 613,
+    "category": "General",
+    "question": "Reset chat",
+    "answer": "Use the 'Clear Chat' button in the sidebar to clear all messages."
+  },
+  {
+    "id": 614,
+    "category": "General",
+    "question": "Where is my profile?",
+    "answer": "Open Account or Profile in the top/navigation menu of the store."
+  },
+  {
+    "id": 615,
+    "category": "General",
+    "question": "Change language",
+    "answer": "Switch UI/query phrasing to English or Hinglish; for voice, adjust language in app.py."
+  },
+  {
+    "id": 616,
+    "category": "General",
+    "question": "Is voice free?",
+    "answer": "Yes, browser audio recording plus SpeechRecognition works without a paid API key here."
+  },
+  {
+    "id": 617,
+    "category": "General",
+    "question": "Why is confidence low?",
+    "answer": "Short, ambiguous, or unseen phrasing scores lower than exact FAQ terms."
+  },
+  {
+    "id": 618,
+    "category": "General",
+    "question": "Confidence score kam kyun hai?",
+    "answer": "Query agar bahut short ya naye words mein ho toh score kam aa sakta hai."
+  },
+  {
+    "id": 619,
+    "category": "General",
+    "question": "What is fuzzy matching?",
+    "answer": "It compares character/token similarity so minor typos still find relevant FAQs."
+  },
+  {
+    "id": 620,
+    "category": "General",
+    "question": "How is feedback saved?",
+    "answer": "Votes append to feedback.jsonl with timestamp, query, and confidence score."
+  },
+  {
+    "id": 621,
+    "category": "General",
+    "question": "Where are unanswered queries saved?",
+    "answer": "Low-confidence queries append to unanswered.jsonl for knowledge-base review."
+  },
+  {
+    "id": 622,
+    "category": "General",
+    "question": "Can I add my own FAQs?",
+    "answer": "Yes, append new {id, category, question, answer} objects to data/faqs.json."
+  },
+  {
+    "id": 623,
+    "category": "General",
+    "question": "Bye for now",
+    "answer": "See you later! Feel free to return anytime."
+  },
+  {
+    "id": 624,
+    "category": "Orders",
+    "question": "Pre-order shipping timeline",
+    "answer": "Pre-orders ship after the official release/stock arrival date shown on the listing."
+  },
+  {
+    "id": 625,
+    "category": "Orders",
+    "question": "Can I merge two separate orders?",
+    "answer": "Separate orders usually cannot be merged once placed; cancel before dispatch if needed."
+  },
+  {
+    "id": 626,
+    "category": "Orders",
+    "question": "Do do orders ek saath merge ho sakte hain?",
+    "answer": "Placed orders aam taur par merge nahi hote; dispatch se pehle cancel kar sakte hain."
+  },
+  {
+    "id": 627,
+    "category": "Shipping",
+    "question": "Rural pin code delivery time",
+    "answer": "Remote or rural pin codes can take a few extra days beyond metro estimates."
+  },
+  {
+    "id": 628,
+    "category": "Shipping",
+    "question": "Address format tips",
+    "answer": "Include house/flat number, street, landmark, city, state, and accurate PIN code."
+  },
+  {
+    "id": 629,
+    "category": "Shipping",
+    "question": "Courier attempted delivery while I was away",
+    "answer": "Check SMS/tracking for re-attempt instructions or contact the hub."
+  },
+  {
+    "id": 630,
+    "category": "Returns & Refunds",
+    "question": "Sealed vs unsealed return policy",
+    "answer": "Sealed items have broader eligibility; opened consumables/hygiene items are usually final sale."
+  },
+  {
+    "id": 631,
+    "category": "Returns & Refunds",
+    "question": "Damaged item during transit",
+    "answer": "Share unboxing video and outer/inner photos within the return window for replacement/refund."
+  },
+  {
+    "id": 632,
+    "category": "Returns & Refunds",
+    "question": "Bank statement shows refund under different name",
+    "answer": "Payment gateways sometimes label refunds under the processor or marketplace entity."
+  },
+  {
+    "id": 633,
+    "category": "Payments",
+    "question": "International card declined",
+    "answer": "Enable international/online usage in your banking app or use a supported domestic method."
+  },
+  {
+    "id": 634,
+    "category": "Payments",
+    "question": "Wallet refund vs bank refund",
+    "answer": "Choose your preferred refund destination where supported, otherwise it returns to the source."
+  },
+  {
+    "id": 635,
+    "category": "Payments",
+    "question": "Pending UPI transaction after 24 hours",
+    "answer": "If not credited automatically, share UTR/screenshot with your bank and support."
+  },
+  {
+    "id": 636,
+    "category": "Offers & Loyalty",
+    "question": "Minimum cart value for coupon",
+    "answer": "Add eligible items to meet the coupon's minimum spend requirement."
+  },
+  {
+    "id": 637,
+    "category": "Offers & Loyalty",
+    "question": "Student or festival discounts",
+    "answer": "Seasonal offers apply automatically when eligible items and dates match."
+  },
+  {
+    "id": 638,
+    "category": "Offers & Loyalty",
+    "question": "Expired gift card extension",
+    "answer": "Gift card validity is fixed by terms; check Help Center for exceptions."
+  },
+  {
+    "id": 639,
+    "category": "Account",
+    "question": "Two-factor authentication setup",
+    "answer": "Enable 2FA/OTP verification in Account > Security if available."
+  },
+  {
+    "id": 640,
+    "category": "Account",
+    "question": "Delete saved addresses",
+    "answer": "Go to Saved Addresses and remove outdated entries."
+  },
+  {
+    "id": 641,
+    "category": "Security",
+    "question": "Account hacked signs",
+    "answer": "Unknown orders, password changes, or unfamiliar logins—reset password and contact support."
+  },
+  {
+    "id": 642,
+    "category": "Security",
+    "question": "Browser autofill safety",
+    "answer": "Avoid saving sensitive details on shared or public computers."
+  },
+  {
+    "id": 643,
+    "category": "Support & Policies",
+    "question": "Data retention policy",
+    "answer": "Order/tax records may be kept as required by law even after account requests."
+  },
+  {
+    "id": 644,
+    "category": "Support & Policies",
+    "question": "Seller rating vs product rating",
+    "answer": "Product rating reflects item quality; seller rating reflects fulfillment and service."
+  },
+  {
+    "id": 645,
+    "category": "Orders",
+    "question": "Invoice billing address vs shipping address",
+    "answer": "Billing address follows your account/payment details; shipping is where it arrives."
+  },
+  {
+    "id": 646,
+    "category": "Shipping",
+    "question": "Holiday backlog delays",
+    "answer": "Festival peaks can add 1–3 days to dispatch and transit."
+  },
+  {
+    "id": 647,
+    "category": "Returns & Refunds",
+    "question": "Exchange item out of stock",
+    "answer": "If replacement stock runs out, a refund or voucher option is typically offered."
+  },
+  {
+    "id": 648,
+    "category": "Payments",
+    "question": "Split COD and online payment",
+    "answer": "Hybrid COD + online payments are generally not supported."
+  },
+  {
+    "id": 649,
+    "category": "Offers & Loyalty",
+    "question": "Referral code not applied",
+    "answer": "Apply the referral during sign-up or first qualifying order before checkout."
+  },
+  {
+    "id": 650,
+    "category": "Account",
+    "question": "Change password",
+    "answer": "Go to Account > Security > Change Password and confirm with current credentials."
+  },
+  {
+    "id": 651,
+    "category": "Security",
+    "question": "Report trademark infringement",
+    "answer": "Submit listing URL and ownership proof via the legal/IP reporting channel."
+  },
+  {
+    "id": 652,
+    "category": "Support & Policies",
+    "question": "Accessibility support",
+    "answer": "Use screen readers, keyboard navigation, or contact support for assisted help."
+  },
+  {
+    "id": 653,
+    "category": "General",
+    "question": "What if the app freezes?",
+    "answer": "Refresh the browser tab, clear cache if needed, or restart the Streamlit server."
+  },
+  {
+    "id": 654,
+    "category": "General",
+    "question": "How to plan 2027 goals?",
+    "answer": "Pick 2–3 measurable goals per area (career, health, finance) and review monthly."
+  },
+  {
+    "id": 655,
+    "category": "General",
+    "question": "2027 goals kaise banayein?",
+    "answer": "Career, health, aur finance mein 2–3 clear targets rakhein aur monthly review karein."
+  },
+  {
+    "id": 656,
+    "category": "General",
+    "question": "Best AI skills to learn in 2027",
+    "answer": "Focus on Python, data/evaluation, RAG/search fundamentals, prompt design, and deployment."
+  },
+  {
+    "id": 657,
+    "category": "General",
+    "question": "Should I upgrade my phone in 2027?",
+    "answer": "Upgrade only when battery, storage, or security updates no longer meet your needs."
+  },
+  {
+    "id": 658,
+    "category": "General",
+    "question": "How to budget for big purchases?",
+    "answer": "Set a dedicated savings bucket and wait 48 hours before non-essential buys."
+  },
+  {
+    "id": 659,
+    "category": "General",
+    "question": "How to avoid impulse shopping?",
+    "answer": "Use a wishlist rule—wait a few days and check if it fits your budget."
+  },
+  {
+    "id": 660,
+    "category": "General",
+    "question": "How to prepare for tech interviews?",
+    "answer": "Practice data structures, system basics, real projects, and clear explanations."
+  },
+  {
+    "id": 661,
+    "category": "General",
+    "question": "How to keep notes organized?",
+    "answer": "Use one folder per project, clear filenames, and weekly summaries."
+  },
+  {
+    "id": 662,
+    "category": "General",
+    "question": "How to beat procrastination?",
+    "answer": "Start with a 5-minute version of the task to break inertia."
+  },
+  {
+    "id": 663,
+    "category": "General",
+    "question": "How to balance college and projects?",
+    "answer": "Time-block fixed study hours and ship small weekly project milestones."
+  },
+  {
+    "id": 664,
+    "category": "General",
+    "question": "College aur projects mein balance kaise rakhein?",
+    "answer": "Fixed study slots banayein aur har hafte chhote project milestones complete karein."
+  },
+  {
+    "id": 665,
+    "category": "General",
+    "question": "How to read documentation faster?",
+    "answer": "Scan headings, check quickstarts, and test one minimal example."
+  },
+  {
+    "id": 666,
+    "category": "General",
+    "question": "How to debug Python errors?",
+    "answer": "Read the last traceback line first, check variable types/keys, and reproduce minimally."
+  },
+  {
+    "id": 667,
+    "category": "General",
+    "question": "Python errors jaldi kaise fix karein?",
+    "answer": "Traceback ki last line dekhein, keys/types check karein, aur chhote input se test karein."
+  },
+  {
+    "id": 668,
+    "category": "General",
+    "question": "What is a good side project?",
+    "answer": "A practical tool that solves a real workflow, includes tests, and logs errors cleanly."
+  },
+  {
+    "id": 669,
+    "category": "General",
+    "question": "How to write a good README?",
+    "answer": "Include overview, setup steps, run commands, folder structure, and known limits."
+  },
+  {
+    "id": 670,
+    "category": "General",
+    "question": "How to track daily habits?",
+    "answer": "Keep a simple checklist and aim for consistency over streaks."
+  },
+  {
+    "id": 671,
+    "category": "General",
+    "question": "How to sleep better?",
+    "answer": "Keep a steady wake time, dim screens earlier, and avoid late caffeine."
+  },
+  {
+    "id": 672,
+    "category": "General",
+    "question": "How to reduce screen fatigue?",
+    "answer": "Follow the 20-20-20 rule and take short walks away from monitors."
+  },
+  {
+    "id": 673,
+    "category": "General",
+    "question": "How to plan a weekend?",
+    "answer": "Mix one errands block, one rest block, and one personal learning/hobby block."
+  },
+  {
+    "id": 674,
+    "category": "General",
+    "question": "How to ask better questions?",
+    "answer": "Share your goal, what you tried, exact error text, and expected behavior."
+  },
+  {
+    "id": 675,
+    "category": "General",
+    "question": "How to back up important files?",
+    "answer": "Keep copies in cloud storage plus an external drive for critical projects."
+  },
+  {
+    "id": 676,
+    "category": "General",
+    "question": "How to choose an online course?",
+    "answer": "Prefer hands-on syllabi, recent updates, and real capstone deliverables."
+  },
+  {
+    "id": 677,
+    "category": "General",
+    "question": "How to review your monthly expenses?",
+    "answer": "Group spending into needs, wants, and savings to spot leaks."
+  },
+  {
+    "id": 678,
+    "category": "General",
+    "question": "How to stay calm before a demo?",
+    "answer": "Rehearse the happy path once, keep sample inputs ready, and test offline fallbacks."
+  },
+  {
+    "id": 679,
+    "category": "General",
+    "question": "Demo se pehle kaise tayyari karein?",
+    "answer": "Sample inputs ready rakhein, main flow ek baar test karein, aur backup plan rakhein."
+  },
+  {
+    "id": 680,
+    "category": "General",
+    "question": "What makes a good chatbot dataset?",
+    "answer": "Clear categories, no duplicates, varied phrasings, and accurate fallback answers."
+  },
+  {
+    "id": 681,
+    "category": "General",
+    "question": "How to evaluate FAQ accuracy?",
+    "answer": "Track precision@1, fallback rate, thumbs-up %, and top unanswered logs."
+  },
+  {
+    "id": 682,
+    "category": "General",
+    "question": "When should I retrain or expand FAQs?",
+    "answer": "Whenever unanswered.jsonl shows repeated real user queries."
+  },
+  {
+    "id": 683,
+    "category": "General",
+    "question": "Ready for 2027?",
+    "answer": "One step at a time—keep building, testing, and learning."
+  }
+]
